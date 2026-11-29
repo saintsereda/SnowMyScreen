@@ -1,0 +1,46 @@
+name: Keep blog PRs mergeable
+
+# Each merge into main changes the shared generated pages (blog index, RSS, sitemap),
+# which makes every other open post/<id> PR conflict. After each push to main this
+# merges main into those branches and rebuilds the generated pages, so they stay green.
+# Branches with a conflict in a source file are skipped and listed in the job summary.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: sync-blog-prs
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Merge main into open post/ PRs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          cp .github/scripts/sync_post_branch.sh "$RUNNER_TEMP/sync.sh"
+          branches=$(gh pr list --state open --base main --limit 100 \
+            --json headRefName,isCrossRepository \
+            --jq '.[] | select(.isCrossRepository | not) | .headRefName | select(startswith("post/"))')
+          for b in $branches; do
+            if bash "$RUNNER_TEMP/sync.sh" "$b"; then :; else
+              echo "- \`$b\`: needs a manual merge (conflict in a source file or failed validation)" >> "$GITHUB_STEP_SUMMARY"
+              git merge --abort 2>/dev/null || true
+              git reset --quiet --hard
+            fi
+            git switch --quiet main
+          done
