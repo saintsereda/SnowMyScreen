@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "slug": "wallpaper-engine-mac",
+      "status": "published",
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "en": {
+        "title": "Wallpaper Engine for Mac? There Is No Mac Version: What Mac Users Use Instead",
+        "footer_label": "Wallpaper Engine on Mac",
+        "meta_title": "Wallpaper Engine for Mac: What to Use Instead | Wonderfall",
+        "description": "Wallpaper Engine has no Mac version. What Mac users use instead, checked November 29, 2026: Backdrop, Wallper, Plash, WallpaperMachine and Wonderfall.",
+        "summary": "Whether Wallpaper Engine runs on a Mac, how to play Workshop wallpapers on macOS, and which live wallpaper apps and overlays Mac users choose instead"
+      },
+      "uk": {
+        "title": "Wallpaper Engine для Mac? Версії для Mac немає: чим його замінити",
+        "footer_label": "Wallpaper Engine на Mac",
+        "meta_title": "Wallpaper Engine для Mac: чим замінити | Wonderfall",
+        "description": "Wallpaper Engine для Mac не існує. Чим його заміняють на Mac станом на 29 листопада 2026 року: Backdrop, Wallper, Plash, WallpaperMachine і Wonderfall.",
+        "summary": "Чи працює Wallpaper Engine на Mac, як запустити шпалери з Workshop на macOS і які живі шпалери та оверлеї обирають замість нього"
+      },
+      "cover": {
+        "video": "/videos/placement-desktop.mp4",
+        "poster": "/videos/placement-desktop.jpg",
+        "alt": {
+          "en": "In Wonderfall’s Desktop only mode, snow falls behind a browser window, in front of the wallpaper",
+          "uk": "У режимі «Тільки на робочому столі» сніг у Wonderfall падає позаду вікна браузера, перед шпалерами"
+        }
+      },
+      "inline": [
+        {
+          "after": "overlay",
+          "video": "/videos/placement-over-windows.mp4",
+          "poster": "/videos/placement-over-windows.jpg",
+          "caption": {
+            "en": "With Over windows, Wonderfall’s snow falls in front of your open windows while you keep working.",
+            "uk": "У режимі «Поверх вікон» сніг у Wonderfall падає перед відкритими вікнами, поки ви працюєте."
+          }
+        },
+        {
+          "after": "wonderfall",
+          "video": "/videos/snowman-building.mp4",
+          "poster": "/videos/snowman-building.jpg",
+          "caption": {
+            "en": "The mitten rolls snowballs along the drift and stacks them into snowmen.",
+            "uk": "Рукавичка котить сніжки по кучугурі й складає з них сніговиків."
+          }
+        }
+      ]
+    },
+    {
       "slug": "snowhush-alternative-mac",
       "status": "published",
       "published": "2026-11-29",
