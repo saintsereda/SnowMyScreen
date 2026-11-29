@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Wallpaper Engine for Mac? There Is No Mac Version: What Mac Users Use Instead](https://getwonderfall.com/blog/wallpaper-engine-mac/): Wallpaper Engine has no Mac version. What Mac users use instead, checked November 29, 2026: Backdrop, Wallper, Plash, WallpaperMachine and Wonderfall.
 - [Santa on Your Mac: Call His Sleigh Across the Desktop, Now in 3D](https://getwonderfall.com/blog/santa-on-mac/): How to get Santa and his reindeer flying across your Mac desktop: turn on Santa flyover, call him any time, make him 3D, and see other Mac apps with a Santa.
 - [Snowy and Let It Snow for Mac: An Alternative Where Snow Piles Up and You Can Shovel It](https://getwonderfall.com/blog/snowy-let-it-snow-alternative-mac/): Snowy! is free and Let It Snow costs US$4.99. What each does with snow, checked November 28, 2026, and Wonderfall: snow that piles up for you to shovel.
 - [CozyMac Alternative: Snow on Your Mac from the Mac App Store, No Activation Key](https://getwonderfall.com/blog/cozymac-alternative-mac/): Is CozyMac free, and do you need a key? What its website says on November 28, 2026, and Wonderfall: a US$3.99 Mac App Store alternative with no key.
@@ -53,6 +54,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [Wallpaper Engine для Mac? Версії для Mac немає: чим його замінити](https://getwonderfall.com/uk/blog/wallpaper-engine-mac/): Wallpaper Engine для Mac не існує. Чим його заміняють на Mac станом на 29 листопада 2026 року: Backdrop, Wallper, Plash, WallpaperMachine і Wonderfall.
 - [Санта на Mac: як покликати його сани на робочий стіл, тепер в 3D](https://getwonderfall.com/uk/blog/santa-on-mac/): Як зробити, щоб Санта з оленями пролітав робочим столом Mac: Політ Санти, кнопка «Покликати Санту», об’ємний стиль і які ще застосунки для Mac мають Санту.
 - [Snowy і Let It Snow для Mac: альтернатива, де сніг накопичується і його можна розкопати](https://getwonderfall.com/uk/blog/snowy-let-it-snow-alternative-mac/): Snowy! безкоштовний, Let It Snow коштує 4,99 долара. Що кожен із них робить зі снігом станом на 28 листопада 2026 року і як сніг накопичується у Wonderfall.
 - [Альтернатива CozyMac: сніг на Mac з Mac App Store, без ключа активації](https://getwonderfall.com/uk/blog/cozymac-alternative-mac/): Чи є безкоштовна версія CozyMac і навіщо йому ключ? Що пише його сайт 28 листопада 2026 року і що дає Wonderfall з Mac App Store: без ключа, одна покупка.
