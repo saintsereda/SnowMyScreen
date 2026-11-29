@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Wallpaper Engine for Mac? There Is No Mac Version: What Mac Users Use Instead](https://getwonderfall.com/blog/wallpaper-engine-mac/): Wallpaper Engine has no Mac version. What Mac users use instead, checked November 29, 2026: Backdrop, Wallper, Plash, WallpaperMachine and Wonderfall.
 - [Snowhush for Mac: The Free Snow App, and What Wonderfall Adds](https://getwonderfall.com/blog/snowhush-alternative-mac/): Snowhush is a free snow app for Mac, Windows and Linux. Where to get it, what version 0.14 added and what Wonderfall adds: a shovel, snowplows and a snowman.
 - [Santa on Your Mac: Call His Sleigh Across the Desktop, Now in 3D](https://getwonderfall.com/blog/santa-on-mac/): How to get Santa and his reindeer flying across your Mac desktop: turn on Santa flyover, call him any time, make him 3D, and see other Mac apps with a Santa.
 - [Snowy and Let It Snow for Mac: An Alternative Where Snow Piles Up and You Can Shovel It](https://getwonderfall.com/blog/snowy-let-it-snow-alternative-mac/): Snowy! is free and Let It Snow costs US$4.99. What each does with snow, checked November 28, 2026, and Wonderfall: snow that piles up for you to shovel.
@@ -54,6 +55,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [Wallpaper Engine для Mac? Версії для Mac немає: чим його замінити](https://getwonderfall.com/uk/blog/wallpaper-engine-mac/): Wallpaper Engine для Mac не існує. Чим його заміняють на Mac станом на 29 листопада 2026 року: Backdrop, Wallper, Plash, WallpaperMachine і Wonderfall.
 - [Snowhush для Mac: безкоштовний застосунок зі снігом і що додає Wonderfall](https://getwonderfall.com/uk/blog/snowhush-alternative-mac/): Snowhush — безкоштовний сніг для Mac, Windows і Linux. Де його завантажити, що додала версія 0.14 і що додає Wonderfall: лопату, снігоочисники й сніговика.
 - [Санта на Mac: як покликати його сани на робочий стіл, тепер в 3D](https://getwonderfall.com/uk/blog/santa-on-mac/): Як зробити, щоб Санта з оленями пролітав робочим столом Mac: Політ Санти, кнопка «Покликати Санту», об’ємний стиль і які ще застосунки для Mac мають Санту.
 - [Snowy і Let It Snow для Mac: альтернатива, де сніг накопичується і його можна розкопати](https://getwonderfall.com/uk/blog/snowy-let-it-snow-alternative-mac/): Snowy! безкоштовний, Let It Snow коштує 4,99 долара. Що кожен із них робить зі снігом станом на 28 листопада 2026 року і як сніг накопичується у Wonderfall.
