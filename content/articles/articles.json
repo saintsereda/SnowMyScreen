@@ -49,6 +49,54 @@
       ]
     },
     {
+      "slug": "snowhush-alternative-mac",
+      "status": "published",
+      "published": "2026-11-29",
+      "updated": "2026-11-29",
+      "en": {
+        "title": "Snowhush for Mac: The Free Snow App, and What Wonderfall Adds",
+        "footer_label": "Snowhush alternative",
+        "meta_title": "Snowhush App: Free Mac Snow and an Alternative | Wonderfall",
+        "description": "Snowhush is a free snow app for Mac, Windows and Linux. Where to get it, what version 0.14 added and what Wonderfall adds: a shovel, snowplows and a snowman.",
+        "summary": "What the free Snowhush app does, where to download it, what version 0.14 added and how Wonderfall compares, checked in November 2026"
+      },
+      "uk": {
+        "title": "Snowhush для Mac: безкоштовний застосунок зі снігом і що додає Wonderfall",
+        "footer_label": "Альтернатива Snowhush",
+        "meta_title": "Snowhush для Mac і альтернатива з App Store | Wonderfall",
+        "description": "Snowhush — безкоштовний сніг для Mac, Windows і Linux. Де його завантажити, що додала версія 0.14 і що додає Wonderfall: лопату, снігоочисники й сніговика.",
+        "summary": "Що вміє безкоштовний Snowhush, де його завантажити, що додала версія 0.14 і чим від нього відрізняється Wonderfall, перевірено в листопаді 2026 року"
+      },
+      "cover": {
+        "video": "/videos/window-snow.mp4",
+        "poster": "/videos/window-snow.jpg",
+        "alt": {
+          "en": "In Wonderfall, snow resting on top of a window slides off when the window moves",
+          "uk": "У Wonderfall сніг на верхньому краю вікна обсипається, коли вікно рухають"
+        }
+      },
+      "inline": [
+        {
+          "after": "clear",
+          "video": "/videos/cleaning-snow.mp4",
+          "poster": "/videos/cleaning-snow.jpg",
+          "caption": {
+            "en": "Snow builds a drift along the bottom of the screen, and the shovel digs it out.",
+            "uk": "Сніг наростає кучугурою внизу екрана, а лопата її розкопує."
+          }
+        },
+        {
+          "after": "holiday",
+          "video": "/videos/lights-snow-square.mp4",
+          "poster": "/videos/lights-snow-square.jpg",
+          "caption": {
+            "en": "Lights glow along the menu bar while snow falls over open windows.",
+            "uk": "Гірлянда світиться вздовж рядка меню, а сніг падає на відкриті вікна."
+          }
+        }
+      ]
+    },
+    {
       "slug": "santa-on-mac",
       "status": "published",
       "published": "2026-11-28",
