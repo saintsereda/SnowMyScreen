@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "slug": "dynamic-wallpaper-not-working-mac",
+      "status": "published",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "en": {
+        "title": "Dynamic Wallpaper Not Moving on Your Mac? What to Check, and How to Get a Desktop That Moves",
+        "footer_label": "Dynamic wallpaper not moving",
+        "meta_title": "Dynamic Wallpaper Not Working on Mac? | Wonderfall",
+        "description": "Why a dynamic or aerial wallpaper looks frozen on a Mac in macOS 27, what to check from Apple’s own guides, and how to get a desktop that moves while you work.",
+        "summary": "What Apple’s dynamic and aerial wallpapers do, why they look still, the checks from Apple’s guides for macOS 27, and how to add motion over any wallpaper"
+      },
+      "uk": {
+        "title": "Динамічні шпалери на Mac чи макбуці не рухаються? Що перевірити і як оживити робочий стіл",
+        "footer_label": "Динамічні шпалери не рухаються",
+        "meta_title": "Динамічні шпалери на Mac не працюють? | Wonderfall",
+        "description": "Чому динамічні шпалери й види з повітря на Mac у macOS 27 виглядають застиглими, що перевірити за довідкою Apple і як зробити, щоб робочий стіл рухався.",
+        "summary": "Що роблять динамічні шпалери й види з повітря, чому вони стоять, що перевірити за довідкою Apple для macOS 27 і як додати рух поверх будь-яких шпалер"
+      },
+      "cover": {
+        "video": "/videos/snow-demo-1440p.mp4",
+        "poster": "/videos/snow-demo-1440p.jpg",
+        "alt": {
+          "en": "Snow falls over a wallpaper that fades from indigo at the top to warm orange at the bottom",
+          "uk": "Сніг падає поверх шпалер, що переходять від індиго вгорі до теплого помаранчевого внизу"
+        }
+      },
+      "inline": [
+        {
+          "after": "motion",
+          "video": "/videos/weather-settings.mp4",
+          "poster": "/videos/weather-settings.jpg",
+          "caption": {
+            "en": "Wonderfall’s Weather settings with presets, Weather area and Display layer, while snow falls over a winter wallpaper.",
+            "uk": "Налаштування погоди у Wonderfall з пресетами, областю ефектів і шаром відображення, поки поверх зимових шпалер падає сніг."
+          }
+        }
+      ]
+    },
+    {
       "slug": "wallpaper-engine-mac",
       "status": "published",
       "published": "2026-11-29",
