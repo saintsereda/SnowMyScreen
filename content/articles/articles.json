@@ -40,6 +40,45 @@
       ]
     },
     {
+      "slug": "live-wallpaper-battery-mac",
+      "status": "published",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "en": {
+        "title": "Do Live Wallpapers and Snow Effects Drain Your MacBook Battery?",
+        "footer_label": "Live wallpapers and battery",
+        "meta_title": "Do Live Wallpapers Drain MacBook Battery? | Wonderfall",
+        "description": "What dynamic wallpapers, live wallpaper apps and snow overlays do on battery, the settings that keep Wonderfall light, and how to check any app on your MacBook.",
+        "summary": "How dynamic wallpapers, video live wallpapers and desktop overlays differ on battery, what developers say their apps do, and how to check energy use in Activity Monitor"
+      },
+      "uk": {
+        "title": "Чи садять живі шпалери й сніг на робочому столі акумулятор MacBook?",
+        "footer_label": "Живі шпалери й акумулятор",
+        "meta_title": "Чи садять живі шпалери акумулятор MacBook? | Wonderfall",
+        "description": "Що роблять від акумулятора динамічні шпалери, живі шпалери й сніг на робочому столі, як зробити Wonderfall легшим і як перевірити будь-яку програму на MacBook.",
+        "summary": "Чим різняться динамічні шпалери, відеошпалери й оверлеї від акумулятора, що пишуть розробники і як перевірити енергоспоживання в «Моніторі активності»"
+      },
+      "cover": {
+        "video": "/videos/snow-1440p.mp4",
+        "poster": "/videos/snow-1440p.jpg",
+        "alt": {
+          "en": "Falling snow over a blue desktop wallpaper",
+          "uk": "Сніг падає поверх синіх шпалер робочого столу"
+        }
+      },
+      "inline": [
+        {
+          "after": "lighter",
+          "video": "/videos/weather-settings.mp4",
+          "poster": "/videos/weather-settings.jpg",
+          "caption": {
+            "en": "Wonderfall’s Weather settings: the Gentle, Balanced, Intense and Custom presets, Weather area and Display layer.",
+            "uk": "Налаштування погоди у Wonderfall: пресети «Легкий», «Збалансований», «Інтенсивний» і «Власні», область ефектів і шар відображення."
+          }
+        }
+      ]
+    },
+    {
       "slug": "live-wallpaper-mac",
       "status": "published",
       "published": "2026-11-30",

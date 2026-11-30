@@ -25,6 +25,7 @@
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
 - [Dynamic Wallpaper Not Moving on Your Mac? What to Check, and How to Get a Desktop That Moves](https://getwonderfall.com/blog/dynamic-wallpaper-not-working-mac/): Why a dynamic or aerial wallpaper looks frozen on a Mac in macOS 27, what to check from Apple’s own guides, and how to get a desktop that moves while you work.
+- [Do Live Wallpapers and Snow Effects Drain Your MacBook Battery?](https://getwonderfall.com/blog/live-wallpaper-battery-mac/): What dynamic wallpapers, live wallpaper apps and snow overlays do on battery, the settings that keep Wonderfall light, and how to check any app on your MacBook.
 - [Can You Have a Live Wallpaper on a Mac? Live Wallpaper Apps vs Desktop Overlays](https://getwonderfall.com/blog/live-wallpaper-mac/): Yes, with an app. What macOS 27 offers on its own, free and paid live wallpaper apps, GIFs and desktop overlays compared, checked November 30, 2026.
 - [Wallpaper Engine for Mac? There Is No Mac Version: What Mac Users Use Instead](https://getwonderfall.com/blog/wallpaper-engine-mac/): Wallpaper Engine has no Mac version. What Mac users use instead, checked November 29, 2026: Backdrop, Wallper, Plash, WallpaperMachine and Wonderfall.
 - [Snowhush for Mac: The Free Snow App, and What Wonderfall Adds](https://getwonderfall.com/blog/snowhush-alternative-mac/): Snowhush is a free snow app for Mac, Windows and Linux. Where to get it, what version 0.14 added and what Wonderfall adds: a shovel, snowplows and a snowman.
@@ -58,6 +59,7 @@
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
 - [Динамічні шпалери на Mac чи макбуці не рухаються? Що перевірити і як оживити робочий стіл](https://getwonderfall.com/uk/blog/dynamic-wallpaper-not-working-mac/): Чому динамічні шпалери й види з повітря на Mac у macOS 27 виглядають застиглими, що перевірити за довідкою Apple і як зробити, щоб робочий стіл рухався.
+- [Чи садять живі шпалери й сніг на робочому столі акумулятор MacBook?](https://getwonderfall.com/uk/blog/live-wallpaper-battery-mac/): Що роблять від акумулятора динамічні шпалери, живі шпалери й сніг на робочому столі, як зробити Wonderfall легшим і як перевірити будь-яку програму на MacBook.
 - [Чи можна поставити живі шпалери на Mac? Застосунки з живими шпалерами й оверлеї](https://getwonderfall.com/uk/blog/live-wallpaper-mac/): Чи можна поставити живі шпалери на Mac чи макбук: що є в macOS 27, безкоштовні й платні застосунки, GIF і чим оверлей відрізняється від живих шпалер.
 - [Wallpaper Engine для Mac? Версії для Mac немає: чим його замінити](https://getwonderfall.com/uk/blog/wallpaper-engine-mac/): Wallpaper Engine для Mac не існує. Чим його заміняють на Mac станом на 29 листопада 2026 року: Backdrop, Wallper, Plash, WallpaperMachine і Wonderfall.
 - [Snowhush для Mac: безкоштовний застосунок зі снігом і що додає Wonderfall](https://getwonderfall.com/uk/blog/snowhush-alternative-mac/): Snowhush — безкоштовний сніг для Mac, Windows і Linux. Де його завантажити, що додала версія 0.14 і що додає Wonderfall: лопату, снігоочисники й сніговика.
