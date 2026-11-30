@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "slug": "live-wallpaper-mac",
+      "status": "published",
+      "published": "2026-11-30",
+      "updated": "2026-11-30",
+      "en": {
+        "title": "Can You Have a Live Wallpaper on a Mac? Live Wallpaper Apps vs Desktop Overlays",
+        "footer_label": "Live wallpaper on a Mac",
+        "meta_title": "Can You Have a Live Wallpaper on a Mac? | Wonderfall",
+        "description": "Yes, with an app. What macOS 27 offers on its own, free and paid live wallpaper apps, GIFs and desktop overlays compared, checked November 30, 2026.",
+        "summary": "What macOS 27 offers on its own, free and paid ways to get a moving desktop, GIF wallpapers, and how a live wallpaper differs from a desktop overlay"
+      },
+      "uk": {
+        "title": "Чи можна поставити живі шпалери на Mac? Застосунки з живими шпалерами й оверлеї",
+        "footer_label": "Живі шпалери на Mac",
+        "meta_title": "Живі шпалери на Mac і макбук: чи можна | Wonderfall",
+        "description": "Чи можна поставити живі шпалери на Mac чи макбук: що є в macOS 27, безкоштовні й платні застосунки, GIF і чим оверлей відрізняється від живих шпалер.",
+        "summary": "Що вміє сама macOS 27, безкоштовні й платні способи оживити робочий стіл, GIF на шпалерах і чим живі шпалери відрізняються від оверлея"
+      },
+      "cover": {
+        "video": "/videos/placement-desktop.mp4",
+        "poster": "/videos/placement-desktop.jpg",
+        "alt": {
+          "en": "In Wonderfall’s Desktop only mode, snow falls behind a browser window, in front of the wallpaper",
+          "uk": "У режимі «Тільки на робочому столі» сніг у Wonderfall падає позаду вікна браузера, перед шпалерами"
+        }
+      },
+      "inline": [
+        {
+          "after": "overlay",
+          "video": "/videos/placement-over-windows.mp4",
+          "poster": "/videos/placement-over-windows.jpg",
+          "caption": {
+            "en": "With Over windows, Wonderfall’s snow falls in front of your open windows while you keep working.",
+            "uk": "У режимі «Поверх вікон» сніг у Wonderfall падає перед відкритими вікнами, поки ви працюєте."
+          }
+        },
+        {
+          "after": "wonderfall",
+          "video": "/videos/petals-demo-1440p.mp4",
+          "poster": "/videos/petals-demo-1440p.jpg",
+          "caption": {
+            "en": "Spring petals drift over a blue gradient wallpaper.",
+            "uk": "Весняні пелюстки летять поверх синіх шпалер із градієнтом."
+          }
+        }
+      ]
+    },
+    {
       "slug": "wallpaper-engine-mac",
       "status": "published",
       "published": "2026-11-29",
