@@ -40,6 +40,54 @@
       ]
     },
     {
+      "slug": "lively-wallpaper-mac",
+      "status": "published",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "en": {
+        "title": "Lively Wallpaper for Mac? It’s Windows Only: Free and Paid Ways to Get a Moving Desktop on macOS",
+        "footer_label": "Lively Wallpaper for Mac",
+        "meta_title": "Lively Wallpaper for Mac? Free Alternatives | Wonderfall",
+        "description": "Lively Wallpaper runs on Windows only. What its developer says about macOS, and the free and paid ways to get web, video or snow wallpapers on your Mac.",
+        "summary": "Why there is no Lively Wallpaper for Mac, what Lively does on Windows, and the free and paid Mac apps for web, video and weather wallpapers, checked in December 2026"
+      },
+      "uk": {
+        "title": "Lively Wallpaper для Mac? Він лише для Windows: безкоштовні й платні способи оживити робочий стіл macOS",
+        "footer_label": "Lively Wallpaper для Mac",
+        "meta_title": "Lively Wallpaper для Mac і альтернативи | Wonderfall",
+        "description": "Lively Wallpaper є лише для Windows. Що розробник каже про macOS і як безкоштовно чи платно поставити на Mac вебсторінку, відео або сніг замість шпалер.",
+        "summary": "Чому Lively Wallpaper немає для Mac, що він уміє на Windows і які безкоштовні та платні застосунки дають на Mac вебшпалери, відеошпалери й погоду, перевірено в грудні 2026 року"
+      },
+      "cover": {
+        "video": "/videos/placement-desktop.mp4",
+        "poster": "/videos/placement-desktop.jpg",
+        "alt": {
+          "en": "In Wonderfall’s Desktop only mode, snow falls behind a browser window, in front of the wallpaper",
+          "uk": "У режимі «Тільки на робочому столі» сніг у Wonderfall падає позаду вікна браузера, перед шпалерами"
+        }
+      },
+      "inline": [
+        {
+          "after": "wonderfall",
+          "video": "/videos/snow-1440p.mp4",
+          "poster": "/videos/snow-1440p.jpg",
+          "caption": {
+            "en": "Snow falls over a blue wallpaper.",
+            "uk": "Сніг падає поверх синіх шпалер."
+          }
+        },
+        {
+          "after": "start",
+          "video": "/videos/petals-demo-1440p.mp4",
+          "poster": "/videos/petals-demo-1440p.jpg",
+          "caption": {
+            "en": "Spring petals drift over a blue gradient wallpaper, one of the effects you can pick.",
+            "uk": "Весняні пелюстки летять поверх синіх шпалер із градієнтом: це один з ефектів, які можна обрати."
+          }
+        }
+      ]
+    },
+    {
       "slug": "decorate-mac-desktop",
       "status": "published",
       "published": "2026-12-02",
@@ -1340,20 +1388,20 @@
       "slug": "snowmyscreen-is-now-wonderfall",
       "status": "published",
       "published": "2026-11-10",
-      "updated": "2026-11-10",
+      "updated": "2026-12-02",
       "en": {
-        "title": "SnowMyScreen Is Now Wonderfall: What’s New in Version 1.2",
-        "footer_label": "What’s new in Wonderfall 1.2",
-        "meta_title": "SnowMyScreen Is Now Wonderfall: What’s New in 1.2",
-        "description": "SnowMyScreen is now Wonderfall. Version 1.2 adds snow drifts and a shovel, Christmas lights with eight scenes, rain, leaves, petals and weather matching.",
-        "summary": "The new name, snow that piles up, decorative lights and four more seasons"
+        "title": "SnowMyScreen Is Now Wonderfall: Same App, New Name, and What It Does Today",
+        "footer_label": "SnowMyScreen is now Wonderfall",
+        "meta_title": "SnowMyScreen Is Now Wonderfall: Same Mac App | Wonderfall",
+        "description": "SnowMyScreen is now Wonderfall, the same Mac App Store app under a new name. What changed in 1.2 and what it does today: snow, rain, lights, trees, penguins.",
+        "summary": "SnowMyScreen’s new name, what version 1.2 added, and what Wonderfall does today"
       },
       "uk": {
-        "title": "SnowMyScreen тепер Wonderfall: що нового у версії 1.2",
-        "footer_label": "Що нового у Wonderfall 1.2",
-        "meta_title": "SnowMyScreen тепер Wonderfall: що нового в 1.2",
-        "description": "SnowMyScreen тепер Wonderfall. У версії 1.2 кучугури й лопата, гірлянда з вісьмома сценами, дощ, листя, пелюстки та вибір за місцевою погодою.",
-        "summary": "Нова назва, сніг, що накопичується, гірлянда й ще чотири сезони"
+        "title": "SnowMyScreen тепер Wonderfall: той самий застосунок, нова назва і що він уміє сьогодні",
+        "footer_label": "SnowMyScreen тепер Wonderfall",
+        "meta_title": "SnowMyScreen тепер Wonderfall: той самий застосунок",
+        "description": "SnowMyScreen тепер Wonderfall, той самий застосунок у Mac App Store під новою назвою. Що додала версія 1.2 і що він уміє сьогодні: сніг, дощ, гірлянда, ялинки.",
+        "summary": "Нова назва SnowMyScreen, що додала версія 1.2 і що Wonderfall уміє сьогодні"
       },
       "cover": {
         "video": "/videos/garland-showcase.mp4",
@@ -1632,19 +1680,19 @@
       "slug": "snowman-mac-desktop",
       "status": "published",
       "published": "2026-11-10",
-      "updated": "2026-11-26",
+      "updated": "2026-12-02",
       "en": {
         "title": "How to Build a Snowman on Your Mac Desktop (and Dress It Up)",
         "footer_label": "Build a snowman on your desktop",
         "meta_title": "Build and Dress a Snowman on Your Mac Desktop | Wonderfall",
-        "description": "Let snow pile up on your Mac screen, roll snowballs, stack a snowman, dress it in the Snowman Wardrobe and set it on a window with Wonderfall 1.6.1.",
+        "description": "Let snow pile up on your Mac screen, build a snowman or place a ready-made one, dress it with a right-click and set it on a window in Wonderfall 1.6.2.",
         "summary": "Roll, stack, dress and throw: playing with the snow that piles up on your screen"
       },
       "uk": {
         "title": "Як зліпити сніговика на робочому столі Mac (і вбрати його)",
         "footer_label": "Сніговик на робочому столі",
         "meta_title": "Сніговик на робочому столі Mac: зліпити й вбрати | Wonderfall",
-        "description": "Хай сніг накопичується внизу екрана Mac: накатайте сніжки, зліпіть сніговика, вберіть його в гардеробі й поставте на вікно у Wonderfall 1.6.1.",
+        "description": "Хай сніг накопичується внизу екрана Mac: зліпіть сніговика чи поставте готового, вберіть його правим кліком і поставте на вікно у Wonderfall 1.6.2.",
         "summary": "Котити, ліпити, вбирати й кидати: гра зі снігом, що накопичується на екрані"
       },
       "cover": {
@@ -1656,15 +1704,6 @@
         }
       },
       "inline": [
-        {
-          "after": "wardrobe",
-          "video": "/videos/snowman-wardrobe-square.mp4",
-          "poster": "/videos/snowman-wardrobe-square.jpg",
-          "caption": {
-            "en": "In the Snowman Wardrobe, a new hat and buttons show on the 3D snowman right away; Santa Hat is second in the Hat tab.",
-            "uk": "У гардеробі сніговика нова шапка й ґудзики одразу з’являються на об’ємному сніговику, а шапка Санти друга на вкладці «Головний убір»."
-          }
-        },
         {
           "after": "windows",
           "video": "/videos/window-snow.mp4",
