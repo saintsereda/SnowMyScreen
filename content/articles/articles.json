@@ -49,6 +49,54 @@
       ]
     },
     {
+      "slug": "live-weather-wallpaper-mac",
+      "status": "published",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "en": {
+        "title": "Live Weather Wallpaper for Mac: Make Your Desktop Match the Weather Outside",
+        "footer_label": "Live weather wallpaper for Mac",
+        "meta_title": "Live Weather Wallpaper for Mac and MacBook | Wonderfall",
+        "description": "macOS has no weather wallpaper. Mac apps that follow the real weather compared, and how to make your desktop snow when it snows outside. Checked Dec 2, 2026.",
+        "summary": "Why macOS has no weather wallpaper, which Mac apps follow the real weather, and how to make your desktop snow when it snows outside"
+      },
+      "uk": {
+        "title": "Живі погодні шпалери для Mac: робочий стіл, що показує погоду за вікном",
+        "footer_label": "Погодні шпалери для Mac",
+        "meta_title": "Погодні шпалери для Mac і макбука | Wonderfall",
+        "description": "У macOS немає погодних шпалер. Які застосунки для Mac стежать за справжньою погодою і як зробити, щоб на робочому столі сніжило разом з вулицею.",
+        "summary": "Чому в macOS немає погодних шпалер, які застосунки для Mac стежать за справжньою погодою і як зробити, щоб на робочому столі сніжило, коли сніжить надворі"
+      },
+      "cover": {
+        "video": "/videos/weather-settings.mp4",
+        "poster": "/videos/weather-settings.jpg",
+        "alt": {
+          "en": "Wonderfall’s Weather settings with presets, Weather area and Display layer, while snow falls over a winter wallpaper",
+          "uk": "Налаштування погоди у Wonderfall з пресетами, областю ефектів і шаром відображення, поки поверх зимових шпалер падає сніг"
+        }
+      },
+      "inline": [
+        {
+          "after": "effects",
+          "video": "/videos/rain-demo-1440p.mp4",
+          "poster": "/videos/rain-demo-1440p.jpg",
+          "caption": {
+            "en": "Rain falls over a desktop wallpaper, the effect Wonderfall picks on rainy and stormy days.",
+            "uk": "Дощ падає поверх шпалер робочого столу: цей ефект Wonderfall обирає в дощові й грозові дні."
+          }
+        },
+        {
+          "after": "wallpaper",
+          "video": "/videos/snow-1440p.mp4",
+          "poster": "/videos/snow-1440p.jpg",
+          "caption": {
+            "en": "Snow falls over a blue wallpaper.",
+            "uk": "Сніг падає поверх синіх шпалер."
+          }
+        }
+      ]
+    },
+    {
       "slug": "dynamic-wallpaper-not-working-mac",
       "status": "published",
       "published": "2026-11-30",
