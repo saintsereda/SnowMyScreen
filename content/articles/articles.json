@@ -931,20 +931,20 @@
       "slug": "christmas-tree-mac-desktop",
       "status": "published",
       "published": "2026-11-22",
-      "updated": "2026-11-27",
+      "updated": "2026-12-02",
       "en": {
         "title": "How to Put a Christmas Tree on Your Mac Desktop (and Let Santa Fly By)",
         "footer_label": "Christmas tree on your desktop",
         "meta_title": "Animated Christmas Tree for Your Mac Desktop | Wonderfall",
-        "description": "Put an animated Christmas tree on your Mac desktop, stand it on top of a window, give each tree its own decorations in Wonderfall 1.6.1 and let Santa fly by.",
-        "summary": "Turn on a decorated tree, stand it on a window, dress each tree its own way and choose how often Santa flies past"
+        "description": "Put an animated Christmas tree with lights on your Mac desktop in macOS, decorate it with a right-click in Wonderfall 1.6.2, stand it on a window, call Santa.",
+        "summary": "Place a decorated tree from Decoration Inventory, dress each one with a right-click, stand it on a window and choose how often Santa flies past"
       },
       "uk": {
         "title": "Як поставити новорічну ялинку на робочий стіл Mac (і покликати Санту)",
         "footer_label": "Новорічна ялинка на робочий стіл",
         "meta_title": "Новорічна ялинка на робочий стіл Mac | Wonderfall",
-        "description": "Жива новорічна ялинка на робочому столі Mac: ялинка на вікні, власні прикраси для кожної у Wonderfall 1.6.1 і Санта з оленями над екраном.",
-        "summary": "Увімкнути прикрашену ялинку, поставити її на вікно, вбрати кожну по-своєму й обрати, як часто пролітає Санта"
+        "description": "Жива новорічна ялинка на робочий стіл Mac: прикраси правим кліком у Wonderfall 1.6.2, ялинка на вікні, кілька ялинок і Санта з оленями над екраном.",
+        "summary": "Поставити прикрашену ялинку з інвентаря декорацій, вбрати кожну правим кліком, поставити на вікно й обрати, як часто пролітає Санта"
       },
       "cover": {
         "video": "/videos/christmas-tree.mp4",
