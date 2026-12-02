@@ -49,6 +49,54 @@
       ]
     },
     {
+      "slug": "decorate-mac-desktop",
+      "status": "published",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "en": {
+        "title": "How to Decorate Your Mac Desktop: Wallpaper, Widgets, Icons and Effects That Change With the Seasons",
+        "footer_label": "Decorate your Mac desktop",
+        "meta_title": "How to Decorate Your Mac Desktop in macOS 27 | Wonderfall",
+        "description": "Customize your Mac desktop and make it look nice: wallpaper, widgets, icon style, folder colors, Stacks and the Dock in macOS 27, plus effects for every season.",
+        "summary": "macOS 27 wallpaper, widgets, icon and folder styles, a tidy desktop and Dock, and a moving layer that changes with the seasons"
+      },
+      "uk": {
+        "title": "Як прикрасити робочий стіл Mac: шпалери, віджети, іконки й ефекти, що міняються з порами року",
+        "footer_label": "Як прикрасити робочий стіл Mac",
+        "meta_title": "Як прикрасити робочий стіл Mac і макбука | Wonderfall",
+        "description": "Як прикрасити робочий стіл Mac у macOS 27: шпалери, віджети, стиль іконок, кольорові папки, стоси й Dock, а ще сніг і гірлянда до Нового року.",
+        "summary": "Шпалери, віджети, стиль іконок і папок у macOS 27, охайний стіл і Dock, а ще рухомий шар, що міняється з порами року"
+      },
+      "cover": {
+        "video": "/videos/placement-desktop.mp4",
+        "poster": "/videos/placement-desktop.jpg",
+        "alt": {
+          "en": "In Wonderfall’s Desktop only mode, snow falls behind a browser window, in front of the wallpaper",
+          "uk": "У режимі «Тільки на робочому столі» сніг у Wonderfall падає позаду вікна браузера, перед шпалерами"
+        }
+      },
+      "inline": [
+        {
+          "after": "seasons",
+          "video": "/videos/petals-demo-1440p.mp4",
+          "poster": "/videos/petals-demo-1440p.jpg",
+          "caption": {
+            "en": "Spring petals drift over a blue gradient wallpaper.",
+            "uk": "Весняні пелюстки летять поверх синіх шпалер із градієнтом."
+          }
+        },
+        {
+          "after": "lights",
+          "video": "/videos/lights-scenes.mp4",
+          "poster": "/videos/lights-scenes.jpg",
+          "caption": {
+            "en": "The Scenes grid in Settings > Lights: the clip switches through Winter Night, Cozy Evening, Spring Bloom and Celebration.",
+            "uk": "Сцени в розділі «Гірлянда»: на записі по черзі вмикаються «Зимова ніч», «Затишний вечір», «Весняний цвіт» і «Свято» (на записі англійський інтерфейс)."
+          }
+        }
+      ]
+    },
+    {
       "slug": "live-weather-wallpaper-mac",
       "status": "published",
       "published": "2026-12-02",
