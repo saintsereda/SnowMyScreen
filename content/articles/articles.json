@@ -49,6 +49,45 @@
       ]
     },
     {
+      "slug": "desktop-effects-performance-mac",
+      "status": "published",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "en": {
+        "title": "Do Desktop Effects Slow Down Your Mac or Games? CPU, WindowServer and What to Check",
+        "footer_label": "Desktop effects and performance",
+        "meta_title": "Do Live Wallpapers Slow Down a Mac or Games? | Wonderfall",
+        "description": "Does a live wallpaper or snow effect slow your Mac or lower FPS in games? What WindowServer does, Game Mode, an Activity Monitor check and lighter settings.",
+        "summary": "What a moving desktop asks of your Mac and your games, what WindowServer does, how to check any app in Activity Monitor and which Wonderfall settings keep it light"
+      },
+      "uk": {
+        "title": "Чи гальмують ефекти на робочому столі Mac та ігри? Процесор, WindowServer і як перевірити",
+        "footer_label": "Ефекти й швидкодія Mac",
+        "meta_title": "Чи гальмують живі шпалери Mac та ігри? | Wonderfall",
+        "description": "Чи гальмують живі шпалери й сніг на робочому столі Mac та ігри? Що таке WindowServer, режим гри, перевірка в «Моніторі активності» й легші налаштування.",
+        "summary": "Що рухомий робочий стіл просить у Mac та ігор, що робить WindowServer, як перевірити будь-яку програму в «Моніторі активності» і які налаштування Wonderfall роблять його легшим"
+      },
+      "cover": {
+        "video": "/videos/placement-desktop.mp4",
+        "poster": "/videos/placement-desktop.jpg",
+        "alt": {
+          "en": "In Wonderfall’s Desktop only mode, snow falls behind a browser window, in front of the wallpaper",
+          "uk": "У режимі «Тільки на робочому столі» сніг у Wonderfall падає позаду вікна браузера, перед шпалерами"
+        }
+      },
+      "inline": [
+        {
+          "after": "lighter",
+          "video": "/videos/weather-settings.mp4",
+          "poster": "/videos/weather-settings.jpg",
+          "caption": {
+            "en": "Wonderfall’s Weather settings: the Gentle, Balanced, Intense and Custom presets, Weather area and Display layer.",
+            "uk": "Налаштування погоди у Wonderfall: пресети «Легкий», «Збалансований», «Інтенсивний» і «Власні», область погодних ефектів і шар відображення."
+          }
+        }
+      ]
+    },
+    {
       "slug": "lively-wallpaper-mac",
       "status": "published",
       "published": "2026-12-02",
@@ -988,20 +1027,20 @@
       "slug": "christmas-tree-mac-desktop",
       "status": "published",
       "published": "2026-11-22",
-      "updated": "2026-11-27",
+      "updated": "2026-12-02",
       "en": {
         "title": "How to Put a Christmas Tree on Your Mac Desktop (and Let Santa Fly By)",
         "footer_label": "Christmas tree on your desktop",
         "meta_title": "Animated Christmas Tree for Your Mac Desktop | Wonderfall",
-        "description": "Put an animated Christmas tree on your Mac desktop, stand it on top of a window, give each tree its own decorations in Wonderfall 1.6.1 and let Santa fly by.",
-        "summary": "Turn on a decorated tree, stand it on a window, dress each tree its own way and choose how often Santa flies past"
+        "description": "Put an animated Christmas tree with lights on your desktop in macOS: decorate it with a right-click in Wonderfall 1.6.2, stand it on a window, call Santa.",
+        "summary": "Place a decorated tree from Decoration Inventory, dress each one with a right-click, stand it on a window and choose how often Santa flies past"
       },
       "uk": {
         "title": "Як поставити новорічну ялинку на робочий стіл Mac (і покликати Санту)",
         "footer_label": "Новорічна ялинка на робочий стіл",
         "meta_title": "Новорічна ялинка на робочий стіл Mac | Wonderfall",
-        "description": "Жива новорічна ялинка на робочому столі Mac: ялинка на вікні, власні прикраси для кожної у Wonderfall 1.6.1 і Санта з оленями над екраном.",
-        "summary": "Увімкнути прикрашену ялинку, поставити її на вікно, вбрати кожну по-своєму й обрати, як часто пролітає Санта"
+        "description": "Жива новорічна ялинка на робочий стіл Mac: прикраси правим кліком у Wonderfall 1.6.2, ялинка на вікні, кілька ялинок і Санта з оленями над екраном.",
+        "summary": "Поставити прикрашену ялинку з інвентаря декорацій, вбрати кожну правим кліком, поставити на вікно й обрати, як часто пролітає Санта"
       },
       "cover": {
         "video": "/videos/christmas-tree.mp4",
@@ -1322,20 +1361,20 @@
       "slug": "christmas-theme-mac",
       "status": "published",
       "published": "2026-11-10",
-      "updated": "2026-11-20",
+      "updated": "2026-12-02",
       "en": {
-        "title": "Christmas Wallpaper for Mac Is Not Enough: Make Your Own Animated Christmas Desktop",
+        "title": "Christmas Theme for Mac: Make Your Own Animated Christmas Desktop",
         "footer_label": "Animated Christmas desktop for Mac",
-        "meta_title": "Christmas MacBook Wallpaper, Brought to Life | Wonderfall",
-        "description": "Keep any Christmas wallpaper on your Mac or MacBook and add a moving scene you tune yourself: snow, menu bar lights, a decorated tree, Santa and snow drifts.",
-        "summary": "Keep your wallpaper and build a moving Christmas scene on top: snow, lights, a decorated tree, Santa and three ready-made looks"
+        "meta_title": "Christmas Theme for Mac and MacBook | Wonderfall",
+        "description": "A Christmas theme for Mac and MacBook on macOS: keep any Christmas wallpaper and add moving snow, menu bar lights, decorated trees and Santa on top of it.",
+        "summary": "Keep your wallpaper and build a moving Christmas scene on top: snow, lights, trees you decorate with a right-click, Santa and three ready-made looks"
       },
       "uk": {
-        "title": "Різдвяних шпалер для Mac замало: зберіть власний анімований різдвяний робочий стіл",
+        "title": "Різдвяна тема для Mac: зберіть власний анімований різдвяний робочий стіл",
         "footer_label": "Анімований різдвяний робочий стіл",
-        "meta_title": "Різдвяні шпалери для MacBook, що оживають | Wonderfall",
-        "description": "Залиште будь-які різдвяні шпалери на Mac чи MacBook і додайте поверх рухому сцену, яку налаштовуєте самі: сніг, гірлянду, ялинку, Санту й кучугури.",
-        "summary": "Залиште свої шпалери й зберіть поверх рухому різдвяну сцену: сніг, гірлянда, прикрашена ялинка, Санта й три готові образи"
+        "meta_title": "Різдвяна тема для Mac і MacBook | Wonderfall",
+        "description": "Різдвяна тема для Mac і MacBook на macOS: залиште будь-які різдвяні шпалери й додайте поверх рухомий сніг, гірлянду, прикрашені ялинки й Санту.",
+        "summary": "Залиште свої шпалери й зберіть поверх рухому різдвяну сцену: сніг, гірлянда, ялинки, які прикрашаєте правим кліком, Санта й три готові образи"
       },
       "cover": {
         "video": "/videos/snow-demo-1440p.mp4",
