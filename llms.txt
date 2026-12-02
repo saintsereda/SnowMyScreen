@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Weatherling for Mac: What It Does, and Wonderfall as an Alternative That Matches Your Local Weather](https://getwonderfall.com/blog/weatherling-alternative-mac/): What the Weatherling app does on a Mac, how its weather sync works and what it costs, and Wonderfall as an alternative that follows your local weather too.
 - [Live Weather Wallpaper for Mac: Make Your Desktop Match the Weather Outside](https://getwonderfall.com/blog/live-weather-wallpaper-mac/): macOS has no weather wallpaper. Mac apps that follow the real weather compared, and how to make your desktop snow when it snows outside. Checked Dec 2, 2026.
 - [Dynamic Wallpaper Not Moving on Your Mac? What to Check, and How to Get a Desktop That Moves](https://getwonderfall.com/blog/dynamic-wallpaper-not-working-mac/): Why a dynamic or aerial wallpaper looks frozen on a Mac in macOS 27, what to check from Apple’s own guides, and how to get a desktop that moves while you work.
 - [Do Live Wallpapers and Snow Effects Drain Your MacBook Battery?](https://getwonderfall.com/blog/live-wallpaper-battery-mac/): What dynamic wallpapers, live wallpaper apps and snow overlays do on battery, the settings that keep Wonderfall light, and how to check any app on your MacBook.
@@ -59,6 +60,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [Weatherling для Mac: що він уміє і Wonderfall як альтернатива, що підлаштовується під вашу погоду](https://getwonderfall.com/uk/blog/weatherling-alternative-mac/): Що вміє застосунок Weatherling на Mac, як він стежить за погодою і скільки коштує, а ще Wonderfall як альтернатива, що теж бере погоду з вашої місцевості.
 - [Живі погодні шпалери для Mac: робочий стіл, що показує погоду за вікном](https://getwonderfall.com/uk/blog/live-weather-wallpaper-mac/): У macOS немає погодних шпалер. Які застосунки для Mac стежать за справжньою погодою і як зробити, щоб на робочому столі сніжило разом з вулицею.
 - [Динамічні шпалери на Mac чи макбуці не рухаються? Що перевірити і як оживити робочий стіл](https://getwonderfall.com/uk/blog/dynamic-wallpaper-not-working-mac/): Чому динамічні шпалери й види з повітря на Mac у macOS 27 виглядають застиглими, що перевірити за довідкою Apple і як зробити, щоб робочий стіл рухався.
 - [Чи садять живі шпалери й сніг на робочому столі акумулятор MacBook?](https://getwonderfall.com/uk/blog/live-wallpaper-battery-mac/): Що роблять від акумулятора динамічні шпалери, живі шпалери й сніг на робочому столі, як зробити Wonderfall легшим і як перевірити будь-яку програму на MacBook.
