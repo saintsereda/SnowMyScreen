@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "slug": "lively-wallpaper-mac",
+      "status": "published",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "en": {
+        "title": "Lively Wallpaper for Mac? It’s Windows Only: Free and Paid Ways to Get a Moving Desktop on macOS",
+        "footer_label": "Lively Wallpaper for Mac",
+        "meta_title": "Lively Wallpaper for Mac? Free Alternatives | Wonderfall",
+        "description": "Lively Wallpaper runs on Windows only. What its developer says about macOS, and the free and paid ways to get web, video or snow wallpapers on your Mac.",
+        "summary": "Why there is no Lively Wallpaper for Mac, what Lively does on Windows, and the free and paid Mac apps for web, video and weather wallpapers, checked in December 2026"
+      },
+      "uk": {
+        "title": "Lively Wallpaper для Mac? Він лише для Windows: безкоштовні й платні способи оживити робочий стіл macOS",
+        "footer_label": "Lively Wallpaper для Mac",
+        "meta_title": "Lively Wallpaper для Mac і альтернативи | Wonderfall",
+        "description": "Lively Wallpaper є лише для Windows. Що розробник каже про macOS і як безкоштовно чи платно поставити на Mac вебсторінку, відео або сніг замість шпалер.",
+        "summary": "Чому Lively Wallpaper немає для Mac, що він уміє на Windows і які безкоштовні та платні застосунки дають на Mac вебшпалери, відеошпалери й погоду, перевірено в грудні 2026 року"
+      },
+      "cover": {
+        "video": "/videos/placement-desktop.mp4",
+        "poster": "/videos/placement-desktop.jpg",
+        "alt": {
+          "en": "In Wonderfall’s Desktop only mode, snow falls behind a browser window, in front of the wallpaper",
+          "uk": "У режимі «Тільки на робочому столі» сніг у Wonderfall падає позаду вікна браузера, перед шпалерами"
+        }
+      },
+      "inline": [
+        {
+          "after": "wonderfall",
+          "video": "/videos/snow-1440p.mp4",
+          "poster": "/videos/snow-1440p.jpg",
+          "caption": {
+            "en": "Snow falls over a blue wallpaper.",
+            "uk": "Сніг падає поверх синіх шпалер."
+          }
+        },
+        {
+          "after": "start",
+          "video": "/videos/petals-demo-1440p.mp4",
+          "poster": "/videos/petals-demo-1440p.jpg",
+          "caption": {
+            "en": "Spring petals drift over a blue gradient wallpaper, one of the effects you can pick.",
+            "uk": "Весняні пелюстки летять поверх синіх шпалер із градієнтом: це один з ефектів, які можна обрати."
+          }
+        }
+      ]
+    },
+    {
       "slug": "decorate-mac-desktop",
       "status": "published",
       "published": "2026-12-02",
