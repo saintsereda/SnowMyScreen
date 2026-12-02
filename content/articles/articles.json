@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "slug": "wonderfall-1-6-2-decorate-in-place",
+      "status": "published",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "en": {
+        "title": "Wonderfall 1.6.2: Decorate Trees and Snowmen Right Where They Stand, Turtle Doves and a Ready-Made Snowman",
+        "footer_label": "What’s new in Wonderfall 1.6.2",
+        "meta_title": "Wonderfall 1.6.2: Decorate Trees in Place | Wonderfall",
+        "description": "Wonderfall 1.6.2 lets you right-click a Christmas tree or snowman on your Mac desktop to decorate it in place, and adds a ready-made snowman and turtle doves.",
+        "summary": "Right-click a tree or snowman to decorate it where it stands, place a ready-made snowman or a pair of turtle doves, and let the effects step aside for full-screen apps"
+      },
+      "uk": {
+        "title": "Wonderfall 1.6.2: прикрашайте ялинки й сніговиків просто на місці, горлиці й готовий сніговик",
+        "footer_label": "Що нового у Wonderfall 1.6.2",
+        "meta_title": "Wonderfall 1.6.2: прикрашайте просто на місці | Wonderfall",
+        "description": "У Wonderfall 1.6.2 ялинку чи сніговика на робочому столі Mac прикрашають правим кліком просто на місці, а ще з’явилися готовий сніговик і пара горлиць.",
+        "summary": "Клацніть правою кнопкою по ялинці чи сніговику, щоб прикрасити його на місці, поставте готового сніговика чи пару горлиць, а ефекти поступаються програмам на весь екран"
+      },
+      "cover": {
+        "video": "/videos/christmas-tree.mp4",
+        "poster": "/videos/christmas-tree.jpg",
+        "alt": {
+          "en": "In Wonderfall, a Christmas tree with glowing lights stands at the bottom of the screen while snow falls.",
+          "uk": "У Wonderfall різдвяна ялинка з вогниками стоїть унизу екрана, а навколо падає сніг."
+        }
+      },
+      "inline": [
+        {
+          "after": "penguins",
+          "video": "/videos/penguins-square.mp4",
+          "poster": "/videos/penguins-square.jpg",
+          "caption": {
+            "en": "Three 3D penguins slide across the snow at the bottom of the screen.",
+            "uk": "Троє об’ємних пінгвінів ковзають снігом унизу екрана."
+          }
+        }
+      ]
+    },
+    {
       "slug": "weatherling-alternative-mac",
       "status": "published",
       "published": "2026-12-02",
