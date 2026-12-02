@@ -1554,20 +1554,20 @@
       "slug": "wonderfall-1-3-snow-on-windows",
       "status": "published",
       "published": "2026-11-10",
-      "updated": "2026-11-10",
+      "updated": "2026-12-02",
       "en": {
-        "title": "Wonderfall 1.3: Snow on Your Windows, Snowballs and a Snowplow",
+        "title": "Wonderfall 1.3: Snow That Lands on Your Windows, and What Came After",
         "footer_label": "What’s new in Wonderfall 1.3",
         "meta_title": "Wonderfall 1.3: Snow on Your Windows | Wonderfall",
-        "description": "Wonderfall 1.3 lets snow settle on top of your Mac windows and move with them, adds snowballs, a snowman, a snowplow and a leaf sweeper.",
-        "summary": "Snow that lands on your windows, and a snow bank you can play with"
+        "description": "Snow on windows arrived in Wonderfall 1.3: it settles on top of your Mac windows and moves with them. Plus snowballs, a snowplow and what came after 1.3.",
+        "summary": "Snow that lands on your windows, a snow bank you can play with, and what changed in the versions after 1.3"
       },
       "uk": {
-        "title": "Wonderfall 1.3: сніг на вікнах, сніжки й снігоочисник",
+        "title": "Wonderfall 1.3: сніг на вікнах і що з’явилося після",
         "footer_label": "Що нового у Wonderfall 1.3",
         "meta_title": "Wonderfall 1.3: сніг на вікнах | Wonderfall",
-        "description": "У Wonderfall 1.3 сніг лягає на верхні краї вікон Mac і рухається з ними, а ще з’явилися сніжки, сніговик, снігоочисник і машинка для листя.",
-        "summary": "Сніг, що лягає на вікна, і кучугура, з якою можна гратися"
+        "description": "Сніг на вікнах з’явився у Wonderfall 1.3: він лягає на верхні краї вікон Mac і рухається з ними. А ще сніжки, снігоочисник і що додали після 1.3.",
+        "summary": "Сніг, що лягає на вікна, кучугура, з якою можна гратися, і що змінилося у версіях після 1.3"
       },
       "cover": {
         "video": "/videos/window-snow.mp4",
@@ -1585,6 +1585,15 @@
           "caption": {
             "en": "The mitten rolls snowballs along the bottom of the screen and stacks them into snowmen.",
             "uk": "Рукавичка котить снігові кулі вздовж низу екрана й складає з них сніговиків."
+          }
+        },
+        {
+          "after": "since",
+          "video": "/videos/snowplow-square.mp4",
+          "poster": "/videos/snowplow-square.jpg",
+          "caption": {
+            "en": "A snowplow drives along the bottom of the screen and clears the snow, the job that Cleanup time! does since 1.5.",
+            "uk": "Снігоочисник їде вздовж низу екрана й прибирає сніг: з 1.5 це робить «Час прибирати!»."
           }
         }
       ]
