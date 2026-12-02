@@ -40,6 +40,54 @@
       ]
     },
     {
+      "slug": "weatherling-alternative-mac",
+      "status": "published",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "en": {
+        "title": "Weatherling for Mac: What It Does, and Wonderfall as an Alternative That Matches Your Local Weather",
+        "footer_label": "Weatherling alternative",
+        "meta_title": "Weatherling Mac App and an Alternative | Wonderfall",
+        "description": "What the Weatherling app does on a Mac, how its weather sync works and what it costs, and Wonderfall as an alternative that follows your local weather too.",
+        "summary": "What Weatherling does, how it follows the real weather, what it costs and how Wonderfall compares, checked in December 2026"
+      },
+      "uk": {
+        "title": "Weatherling для Mac: що він уміє і Wonderfall як альтернатива, що підлаштовується під вашу погоду",
+        "footer_label": "Альтернатива Weatherling",
+        "meta_title": "Weatherling для Mac і альтернатива | Wonderfall",
+        "description": "Що вміє застосунок Weatherling на Mac, як він стежить за погодою і скільки коштує, а ще Wonderfall як альтернатива, що теж бере погоду з вашої місцевості.",
+        "summary": "Що вміє Weatherling, як він стежить за справжньою погодою, скільки коштує і чим від нього відрізняється Wonderfall, перевірено в грудні 2026 року"
+      },
+      "cover": {
+        "video": "/videos/rain-demo-1440p.mp4",
+        "poster": "/videos/rain-demo-1440p.jpg",
+        "alt": {
+          "en": "Rain falling over a desktop wallpaper in Wonderfall",
+          "uk": "Дощ у Wonderfall падає поверх шпалер робочого столу"
+        }
+      },
+      "inline": [
+        {
+          "after": "snow",
+          "video": "/videos/cleaning-snow.mp4",
+          "poster": "/videos/cleaning-snow.jpg",
+          "caption": {
+            "en": "Snow builds a drift along the bottom of the screen, and the shovel digs it out.",
+            "uk": "Сніг наростає кучугурою внизу екрана, а лопата її розкопує."
+          }
+        },
+        {
+          "after": "more",
+          "video": "/videos/lights-snow-square.mp4",
+          "poster": "/videos/lights-snow-square.jpg",
+          "caption": {
+            "en": "Lights glow along the menu bar while snow falls over open windows.",
+            "uk": "Гірлянда світиться вздовж рядка меню, а сніг падає на відкриті вікна."
+          }
+        }
+      ]
+    },
+    {
       "slug": "desktop-effects-performance-mac",
       "status": "published",
       "published": "2026-12-02",
