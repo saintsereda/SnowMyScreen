@@ -790,12 +790,12 @@
       "slug": "penguins-mac-desktop",
       "status": "published",
       "published": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-12-02",
       "en": {
         "title": "Penguins on Your Mac Desktop: Call a Penguin Parade Across the Snow",
         "footer_label": "Penguins on your desktop",
         "meta_title": "Penguins on Your Mac Desktop: Call a Parade | Wonderfall",
-        "description": "Call three penguins onto your Mac desktop with Wonderfall: they run in, belly-slide across the snow, step up onto the Dock, wave and run off by themselves.",
+        "description": "Call three penguins onto your Mac desktop from the Wonderfall menu: they run in, belly-slide across the snow, step up onto the Dock and run off by themselves.",
         "summary": "Call three penguins, give them a snow bank and the Dock to climb, and see what they do and don’t do"
       },
       "uk": {
@@ -814,6 +814,15 @@
         }
       },
       "inline": [
+        {
+          "after": "parade",
+          "video": "/videos/penguins-square.mp4",
+          "poster": "/videos/penguins-square.jpg",
+          "caption": {
+            "en": "Three 3D penguins slide across the snow at the bottom of the screen.",
+            "uk": "Троє об’ємних пінгвінів ковзають снігом унизу екрана."
+          }
+        },
         {
           "after": "snow",
           "video": "/videos/cleaning-snow.mp4",
