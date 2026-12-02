@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Do Desktop Effects Slow Down Your Mac or Games? CPU, WindowServer and What to Check](https://getwonderfall.com/blog/desktop-effects-performance-mac/): Does a live wallpaper or snow effect slow your Mac or lower FPS in games? What WindowServer does, Game Mode, an Activity Monitor check and lighter settings.
 - [Lively Wallpaper for Mac? It’s Windows Only: Free and Paid Ways to Get a Moving Desktop on macOS](https://getwonderfall.com/blog/lively-wallpaper-mac/): Lively Wallpaper runs on Windows only. What its developer says about macOS, and the free and paid ways to get web, video or snow wallpapers on your Mac.
 - [How to Decorate Your Mac Desktop: Wallpaper, Widgets, Icons and Effects That Change With the Seasons](https://getwonderfall.com/blog/decorate-mac-desktop/): Customize your Mac desktop and make it look nice: wallpaper, widgets, icon style, folder colors, Stacks and the Dock in macOS 27, plus effects for every season.
 - [Live Weather Wallpaper for Mac: Make Your Desktop Match the Weather Outside](https://getwonderfall.com/blog/live-weather-wallpaper-mac/): macOS has no weather wallpaper. Mac apps that follow the real weather compared, and how to make your desktop snow when it snows outside. Checked Dec 2, 2026.
@@ -61,6 +62,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [Чи гальмують ефекти на робочому столі Mac та ігри? Процесор, WindowServer і як перевірити](https://getwonderfall.com/uk/blog/desktop-effects-performance-mac/): Чи гальмують живі шпалери й сніг на робочому столі Mac та ігри? Що таке WindowServer, режим гри, перевірка в «Моніторі активності» й легші налаштування.
 - [Lively Wallpaper для Mac? Він лише для Windows: безкоштовні й платні способи оживити робочий стіл macOS](https://getwonderfall.com/uk/blog/lively-wallpaper-mac/): Lively Wallpaper є лише для Windows. Що розробник каже про macOS і як безкоштовно чи платно поставити на Mac вебсторінку, відео або сніг замість шпалер.
 - [Як прикрасити робочий стіл Mac: шпалери, віджети, іконки й ефекти, що міняються з порами року](https://getwonderfall.com/uk/blog/decorate-mac-desktop/): Як прикрасити робочий стіл Mac у macOS 27: шпалери, віджети, стиль іконок, кольорові папки, стоси й Dock, а ще сніг і гірлянда до Нового року.
 - [Живі погодні шпалери для Mac: робочий стіл, що показує погоду за вікном](https://getwonderfall.com/uk/blog/live-weather-wallpaper-mac/): У macOS немає погодних шпалер. Які застосунки для Mac стежать за справжньою погодою і як зробити, щоб на робочому столі сніжило разом з вулицею.
