@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "slug": "cherry-blossom-mac-desktop",
+      "status": "published",
+      "published": "2026-12-04",
+      "updated": "2026-12-04",
+      "en": {
+        "title": "Cherry Blossom Live Wallpaper for Mac: Falling Sakura Petals Over Your Own Background",
+        "footer_label": "Cherry blossom live wallpaper for Mac",
+        "meta_title": "Cherry Blossom Live Wallpaper for Mac | Wonderfall",
+        "description": "macOS has no cherry blossom live wallpaper. Keep your own sakura photo, let pink petals fall over it, add Spring Bloom lights, and compare sakura apps.",
+        "summary": "What macOS offers for a sakura desktop, how to make petals fall over your own cherry blossom photo, petal piles and the broom, Spring Bloom lights, and the cherry blossom apps compared"
+      },
+      "uk": {
+        "title": "Сакура на робочому столі Mac: пелюстки падають поверх ваших шпалер",
+        "footer_label": "Сакура на робочому столі Mac",
+        "meta_title": "Сакура на робочий стіл Mac: живі шпалери | Wonderfall",
+        "description": "Як зробити сакуру на робочий стіл Mac: пелюстки падають поверх вашого фото, рожева гірлянда «Весняний цвіт», мітла для купок і застосунки з сакурою.",
+        "summary": "Що є в самій macOS, як пустити пелюстки сакури поверх свого фото, купки пелюсток і мітла, гірлянда «Весняний цвіт» і порівняння застосунків із сакурою"
+      },
+      "cover": {
+        "video": "/videos/petals-1440p.mp4",
+        "poster": "/videos/petals-1440p.jpg",
+        "alt": {
+          "en": "Wonderfall’s Spring petals fall across a Mac desktop over a wallpaper that fades from blue to warm gold",
+          "uk": "Весняні пелюстки Wonderfall падають на робочому столі Mac поверх шпалер, що переходять від синього до теплого золотого"
+        }
+      },
+      "inline": [
+        {
+          "after": "lights",
+          "video": "/videos/lights-scenes.mp4",
+          "poster": "/videos/lights-scenes.jpg",
+          "caption": {
+            "en": "The Scenes grid in Settings > Lights: clicking Spring Bloom turns the string into pink, red and white heart bulbs.",
+            "uk": "Сцени в розділі «Гірлянда»: після кліку на «Весняний цвіт» лампочки стають рожевими, червоними й білими серцями (на записі англійський інтерфейс)."
+          }
+        }
+      ]
+    },
+    {
       "slug": "wonderfall-1-6-2-decorate-in-place",
       "status": "published",
       "published": "2026-12-02",
