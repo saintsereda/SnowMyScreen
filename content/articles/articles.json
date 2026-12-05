@@ -40,6 +40,45 @@
       ]
     },
     {
+      "slug": "valentines-mac-desktop",
+      "status": "published",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "en": {
+        "title": "Valentine’s Day on Your Mac: Falling Hearts and Heart Lights Over Your Own Background",
+        "footer_label": "Valentine’s Day desktop for Mac",
+        "meta_title": "Valentine’s Day Background for Mac and MacBook | Wonderfall",
+        "description": "Give your Mac or MacBook a Valentine’s background that moves: pink heart lights along the menu bar and your own hearts falling over your wallpaper.",
+        "summary": "Pink heart lights with the Spring Bloom scene, your own falling hearts and a light style that turns to hearts by itself on February 7"
+      },
+      "uk": {
+        "title": "День закоханих на робочому столі Mac: серця, що падають, і гірлянда із сердечок",
+        "footer_label": "День закоханих на робочому столі",
+        "meta_title": "Заставка на День закоханих для Mac і MacBook | Wonderfall",
+        "description": "Шпалери на робочий стіл до Дня закоханих можна оживити: рожева гірлянда із сердечок уздовж рядка меню і ваші власні серця, що падають поверх шпалер.",
+        "summary": "Рожева гірлянда із сердечок у сцені «Весняний цвіт», ваші власні серця, що падають, і гірлянда, яка сама переходить на сердечка 7 лютого"
+      },
+      "cover": {
+        "video": "/videos/petals-demo-1440p.mp4",
+        "poster": "/videos/petals-demo-1440p.jpg",
+        "alt": {
+          "en": "Pink and white spring petals drift down over a blue gradient wallpaper",
+          "uk": "Рожеві й білі весняні пелюстки пливуть донизу поверх синіх шпалер із градієнтом"
+        }
+      },
+      "inline": [
+        {
+          "after": "lights",
+          "video": "/videos/lights-scenes.mp4",
+          "poster": "/videos/lights-scenes.jpg",
+          "caption": {
+            "en": "Scenes in Settings > Lights: when Spring Bloom is clicked, the string along the menu bar turns into pink, red and white heart bulbs, before the clip moves on to Celebration.",
+            "uk": "Сцени в розділі «Гірлянда»: після клацання на «Весняний цвіт» гірлянда вздовж рядка меню стає рожево-червоно-білими сердечками, а далі запис переходить до сцени «Свято» (на записі англійський інтерфейс)."
+          }
+        }
+      ]
+    },
+    {
       "slug": "wonderfall-1-6-2-decorate-in-place",
       "status": "published",
       "published": "2026-12-02",
