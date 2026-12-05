@@ -1258,20 +1258,20 @@
       "slug": "christmas-screensaver-mac",
       "status": "published",
       "published": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-03",
       "en": {
-        "title": "Christmas Screensaver for Mac: Built-in Options and a Festive Desktop While You Work",
+        "title": "Christmas Screensaver for Mac: Free Built-in Options and a Festive Desktop While You Work",
         "footer_label": "Christmas screensaver for Mac",
-        "meta_title": "Christmas Screensaver for Mac: Your Options | Wonderfall",
-        "description": "Make a Christmas screensaver on your Mac from your own photos, check old downloads before you open them, and keep snow and lights on screen while you work.",
-        "summary": "Your own holiday photos as a screen saver, what to know about old downloads, and a festive screen while you work"
+        "meta_title": "Free Christmas Screensaver for Mac and MacBook | Wonderfall",
+        "description": "Turn your own photos into a Christmas screen saver in System Settings, and keep snow, lights and Santa on your Mac screen while you work.",
+        "summary": "A screen saver from your own holiday photos, whether macOS has a snow one, and snow, lights and Santa while you work"
       },
       "uk": {
-        "title": "Різдвяна заставка для Mac: вбудовані варіанти й святковий робочий стіл під час роботи",
+        "title": "Різдвяна заставка для Mac: безкоштовні вбудовані варіанти й святковий робочий стіл під час роботи",
         "footer_label": "Різдвяна заставка для Mac",
-        "meta_title": "Різдвяна заставка для Mac: усі варіанти | Wonderfall",
-        "description": "Зробіть різдвяну заставку на Mac із власних фото, перевірте старі завантажені файли й залиште сніг і гірлянду на екрані, поки ви працюєте.",
-        "summary": "Ваші святкові фото як заставка, що знати про старі завантаження і святковий екран під час роботи"
+        "meta_title": "Безкоштовна різдвяна заставка для Mac і MacBook | Wonderfall",
+        "description": "Різдвяна заставка з ваших власних фото в «Системних параметрах», а сніг, гірлянда й Санта лишаються на екрані Mac, поки ви працюєте.",
+        "summary": "Заставка з ваших святкових фото, чи є в macOS снігова, і сніг, гірлянда й Санта на екрані під час роботи"
       },
       "cover": {
         "video": "/videos/snow-christmas-1440p.mp4",
@@ -1293,11 +1293,11 @@
         },
         {
           "after": "santa",
-          "video": "/videos/santa-flyover.mp4",
-          "poster": "/videos/santa-flyover.jpg",
+          "video": "/videos/santa-square.mp4",
+          "poster": "/videos/santa-square.jpg",
           "caption": {
-            "en": "Santa and his reindeer fly under the lights while the Settings window is open.",
-            "uk": "Санта з оленями пролітає під гірляндою, поки відкрито вікно налаштувань."
+            "en": "With Character style set to 3D, Santa and his reindeer fly over open windows while snow falls.",
+            "uk": "Зі стилем персонажів 3D Санта з оленями пролітає над відкритими вікнами, поки падає сніг."
           }
         }
       ]
