@@ -1,10 +1,16 @@
 name: Blog draft to Telegram
 
 # The writer routine opens a PR from post/<id> with the blog-draft label.
-# pull_request_target runs this file from main, never the PR's copy, and the
-# PR text only reaches the script through env and a file, never the shell.
+# Plain pull_request, not pull_request_target: since 2026-12-03 GitHub blocks
+# pull_request_target on public repositories unless an Actions policy allows it
+# (https://gh.io/securely-using-pull_request_target), and every run ended in
+# startup_failure. A same-repository branch gets the secrets under
+# pull_request; the job below runs only for post/ branches of this repository
+# (only people with write access can push them), and forks get no secrets.
+# The script is checked out from main, and the PR text only reaches it through
+# env and a file, never the shell.
 on:
-  pull_request_target:
+  pull_request:
     # gh pr create --label fires both opened and labeled; react to labeled only,
     # or every draft arrives in Telegram twice.
     types: [labeled]
