@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Cherry Blossom Live Wallpaper for Mac: Falling Sakura Petals Over Your Own Background](https://getwonderfall.com/blog/cherry-blossom-mac-desktop/): macOS has no cherry blossom live wallpaper. Keep your own sakura photo, let pink petals fall over it, add Spring Bloom lights, and compare sakura apps.
 - [Valentine’s Day on Your Mac: Falling Hearts and Heart Lights Over Your Own Background](https://getwonderfall.com/blog/valentines-mac-desktop/): Give your Mac or MacBook a Valentine’s background that moves: pink heart lights along the menu bar and your own hearts falling over your wallpaper.
 - [Wonderfall 1.6.2: Decorate Trees and Snowmen Right Where They Stand, Turtle Doves and a Ready-Made Snowman](https://getwonderfall.com/blog/wonderfall-1-6-2-decorate-in-place/): Wonderfall 1.6.2 lets you right-click a Christmas tree or snowman on your Mac desktop to decorate it in place, and adds a ready-made snowman and turtle doves.
 - [Weatherling for Mac: What It Does, and Wonderfall as an Alternative That Matches Your Local Weather](https://getwonderfall.com/blog/weatherling-alternative-mac/): What the Weatherling app does on a Mac, how its weather sync works and what it costs, and Wonderfall as an alternative that follows your local weather too.
@@ -65,6 +66,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [Сакура на робочому столі Mac: пелюстки падають поверх ваших шпалер](https://getwonderfall.com/uk/blog/cherry-blossom-mac-desktop/): Як зробити сакуру на робочий стіл Mac: пелюстки падають поверх вашого фото, рожева гірлянда «Весняний цвіт», мітла для купок і застосунки з сакурою.
 - [День закоханих на робочому столі Mac: серця, що падають, і гірлянда із сердечок](https://getwonderfall.com/uk/blog/valentines-mac-desktop/): Шпалери на робочий стіл до Дня закоханих можна оживити: рожева гірлянда із сердечок уздовж рядка меню і ваші власні серця, що падають поверх шпалер.
 - [Wonderfall 1.6.2: прикрашайте ялинки й сніговиків просто на місці, горлиці й готовий сніговик](https://getwonderfall.com/uk/blog/wonderfall-1-6-2-decorate-in-place/): У Wonderfall 1.6.2 ялинку чи сніговика на робочому столі Mac прикрашають правим кліком просто на місці, а ще з’явилися готовий сніговик і пара горлиць.
 - [Weatherling для Mac: що він уміє і Wonderfall як альтернатива, що підлаштовується під вашу погоду](https://getwonderfall.com/uk/blog/weatherling-alternative-mac/): Що вміє застосунок Weatherling на Mac, як він стежить за погодою і скільки коштує, а ще Wonderfall як альтернатива, що теж бере погоду з вашої місцевості.
