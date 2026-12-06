@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Fun Things to Do With Your New MacBook Neo: Make It Snow, Call Santa and Hang Lights](https://getwonderfall.com/blog/fun-things-macbook-neo/): Fun things to do with a new MacBook Neo this winter: Apple’s own tips, plus snow that piles up on your windows, Santa, penguins, lights and a snowman.
 - [Cherry Blossom Live Wallpaper for Mac: Falling Sakura Petals Over Your Own Background](https://getwonderfall.com/blog/cherry-blossom-mac-desktop/): macOS has no cherry blossom live wallpaper. Keep your own sakura photo, let pink petals fall over it, add Spring Bloom lights, and compare sakura apps.
 - [Wonderfall 1.6.2: Decorate Trees and Snowmen Right Where They Stand, Turtle Doves and a Ready-Made Snowman](https://getwonderfall.com/blog/wonderfall-1-6-2-decorate-in-place/): Wonderfall 1.6.2 lets you right-click a Christmas tree or snowman on your Mac desktop to decorate it in place, and adds a ready-made snowman and turtle doves.
 - [Weatherling for Mac: What It Does, and Wonderfall as an Alternative That Matches Your Local Weather](https://getwonderfall.com/blog/weatherling-alternative-mac/): What the Weatherling app does on a Mac, how its weather sync works and what it costs, and Wonderfall as an alternative that follows your local weather too.
@@ -65,6 +66,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [Чим зайнятися на новому MacBook Neo: сніг, Санта і гірлянда на робочому столі](https://getwonderfall.com/uk/blog/fun-things-macbook-neo/): Чим зайнятися на новому MacBook Neo взимку: поради Apple, а ще сніг, що лягає на вікна, Санта, пінгвіни, гірлянда й сніговик на робочому столі.
 - [Сакура на робочому столі Mac: пелюстки падають поверх ваших шпалер](https://getwonderfall.com/uk/blog/cherry-blossom-mac-desktop/): Як зробити сакуру на робочий стіл Mac: пелюстки падають поверх вашого фото, рожева гірлянда «Весняний цвіт», мітла для купок і застосунки з сакурою.
 - [Wonderfall 1.6.2: прикрашайте ялинки й сніговиків просто на місці, горлиці й готовий сніговик](https://getwonderfall.com/uk/blog/wonderfall-1-6-2-decorate-in-place/): У Wonderfall 1.6.2 ялинку чи сніговика на робочому столі Mac прикрашають правим кліком просто на місці, а ще з’явилися готовий сніговик і пара горлиць.
 - [Weatherling для Mac: що він уміє і Wonderfall як альтернатива, що підлаштовується під вашу погоду](https://getwonderfall.com/uk/blog/weatherling-alternative-mac/): Що вміє застосунок Weatherling на Mac, як він стежить за погодою і скільки коштує, а ще Wonderfall як альтернатива, що теж бере погоду з вашої місцевості.
