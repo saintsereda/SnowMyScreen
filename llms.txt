@@ -62,7 +62,7 @@
 - [How to Build a Snowman on Your Mac Desktop (and Dress It Up)](https://getwonderfall.com/blog/snowman-mac-desktop/): Let snow pile up on your Mac screen, build a snowman or place a ready-made one, dress it with a right-click and set it on a window in Wonderfall 1.6.2.
 - [Wonderfall 1.3: Snow That Lands on Your Windows, and What Came After](https://getwonderfall.com/blog/wonderfall-1-3-snow-on-windows/): Snow on windows arrived in Wonderfall 1.3: it settles on top of your Mac windows and moves with them. Plus snowballs, a snowplow and what came after 1.3.
 - [Animated Snow on Your Mac: Live Wallpaper, Screensaver or Overlay?](https://getwonderfall.com/blog/animated-snow-mac-desktop/): Want a snow live wallpaper or a snow screensaver on your Mac? Compare both with an overlay that keeps snow falling and piling up while you work.
-- [How to Make It Snow on Your Mac or MacBook Desktop (and Other Seasonal Effects)](https://getwonderfall.com/blog/mac-desktop-effects/): Make it snow on your Mac or MacBook desktop in a few steps, let the snow pile up on your windows, shovel it away and try other seasons. Updated for 1.6.1.
+- [Snow on Mac: How to Make It Snow on Your Mac or MacBook Desktop](https://getwonderfall.com/blog/mac-desktop-effects/): Get a snow effect on your Mac or MacBook in a few steps: snow falls behind or over your windows, piles up, and you shovel it away. Updated for 1.6.2.
 
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
@@ -105,7 +105,7 @@
 - [Як зліпити сніговика на робочому столі Mac (і вбрати його)](https://getwonderfall.com/uk/blog/snowman-mac-desktop/): Хай сніг накопичується внизу екрана Mac: зліпіть сніговика чи поставте готового, вберіть його правим кліком і поставте на вікно у Wonderfall 1.6.2.
 - [Wonderfall 1.3: сніг на вікнах і що з’явилося після](https://getwonderfall.com/uk/blog/wonderfall-1-3-snow-on-windows/): Сніг на вікнах з’явився у Wonderfall 1.3: він лягає на верхні краї вікон Mac і рухається з ними. А ще сніжки, снігоочисник і що додали після 1.3.
 - [Анімований сніг на Mac: живі шпалери, заставка чи оверлей?](https://getwonderfall.com/uk/blog/animated-snow-mac-desktop/): Хочете живі шпалери зі снігом на Mac? Порівнюємо рухомі шпалери, сніжну заставку й оверлей, у якому сніг падає й накопичується, поки ви працюєте.
-- [Як зробити сніг на робочому столі Mac чи MacBook (та інші сезонні ефекти)](https://getwonderfall.com/uk/blog/mac-desktop-effects/): Як за кілька кроків зробити сніг на робочому столі Mac чи MacBook: він лягає на вікна, збирається внизу, його можна розкопати, а ще є інші сезони.
+- [Як зробити сніг на робочому столі Mac чи MacBook (та інші сезонні ефекти)](https://getwonderfall.com/uk/blog/mac-desktop-effects/): Як за кілька кроків зробити сніг на робочому столі Mac чи MacBook: за вікнами чи поверх них, на двох моніторах, з кучугурами, які можна розкопати.
 - [Допомога](https://getwonderfall.com/uk/support/)
 - [Конфіденційність](https://getwonderfall.com/uk/privacy.html)
 - [Прес-кіт](https://getwonderfall.com/uk/press/)
