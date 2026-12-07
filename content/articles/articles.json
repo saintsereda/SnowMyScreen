@@ -1668,20 +1668,20 @@
       "status": "published",
       "featured": true,
       "published": "2026-10-05",
-      "updated": "2026-11-27",
+      "updated": "2026-12-07",
       "en": {
-        "title": "How to Make It Snow on Your Mac or MacBook Desktop (and Other Seasonal Effects)",
+        "title": "Snow on Mac: How to Make It Snow on Your Mac or MacBook Desktop",
         "footer_label": "Snow on your Mac desktop",
-        "meta_title": "How to Make It Snow on Your Mac or MacBook | Wonderfall",
-        "description": "Make it snow on your Mac or MacBook desktop in a few steps, let the snow pile up on your windows, shovel it away and try other seasons. Updated for 1.6.1.",
-        "summary": "Falling snow on your Mac or MacBook, drifts you can shovel, snow on your windows and other seasonal effects that stay out of your way"
+        "meta_title": "Snow on Mac: Make It Snow on Your MacBook | Wonderfall",
+        "description": "Get a snow effect on your Mac or MacBook in a few steps: snow falls behind or over your windows, piles up, and you shovel it away. Updated for 1.6.2.",
+        "summary": "Falling snow on your Mac or MacBook, behind or over your windows, on one or two displays, drifts you can shovel and other seasonal effects"
       },
       "uk": {
         "title": "Як зробити сніг на робочому столі Mac чи MacBook (та інші сезонні ефекти)",
         "footer_label": "Сніг на робочому столі Mac",
         "meta_title": "Як зробити сніг на робочому столі Mac | Wonderfall",
-        "description": "Як за кілька кроків зробити сніг на робочому столі Mac чи MacBook: він лягає на вікна, збирається внизу, його можна розкопати, а ще є інші сезони.",
-        "summary": "Сніг на робочому столі Mac чи MacBook, кучугури, які можна розкопати, сніг на вікнах та інші сезонні ефекти, що не заважають працювати"
+        "description": "Як за кілька кроків зробити сніг на робочому столі Mac чи MacBook: за вікнами чи поверх них, на двох моніторах, з кучугурами, які можна розкопати.",
+        "summary": "Сніг на робочому столі Mac чи MacBook за вікнами чи поверх них, на одному чи двох дисплеях, кучугури, які можна розкопати, та інші сезонні ефекти"
       },
       "cover": {
         "video": "/videos/snow-demo-1440p.mp4",
@@ -1708,6 +1708,15 @@
           "caption": {
             "en": "The top strip keeps the effect near the menu bar.",
             "uk": "Верхня смуга тримає ефект біля рядка меню."
+          }
+        },
+        {
+          "after": "behind",
+          "video": "/videos/placement-over-windows.mp4",
+          "poster": "/videos/placement-over-windows.jpg",
+          "caption": {
+            "en": "Over windows: the snow falls in front of open windows, and clicks still pass through.",
+            "uk": "«Поверх вікон»: сніг падає перед відкритими вікнами, а кліки все одно проходять крізь нього."
           }
         },
         {
@@ -1766,11 +1775,11 @@
         },
         {
           "after": "play",
-          "video": "/videos/snowman-wardrobe-square.mp4",
-          "poster": "/videos/snowman-wardrobe-square.jpg",
+          "video": "/videos/snowman-building.mp4",
+          "poster": "/videos/snowman-building.jpg",
           "caption": {
-            "en": "Right-click a snowman to change its hat, face and buttons in the Snowman Wardrobe.",
-            "uk": "Правий клік по сніговику відкриває гардероб, де можна змінити шапку, обличчя й ґудзики."
+            "en": "The mitten rolls snowballs along the drift and stacks them into a snowman.",
+            "uk": "Рукавичка котить сніжки по кучугурі й складає з них сніговика."
           }
         }
       ]
