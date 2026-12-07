@@ -1797,20 +1797,20 @@
       "slug": "christmas-lights-mac-desktop",
       "status": "published",
       "published": "2026-11-10",
-      "updated": "2026-11-27",
+      "updated": "2026-12-07",
       "en": {
         "title": "How to Put Christmas Lights on Your Mac Screen",
         "footer_label": "Christmas lights on your Mac",
         "meta_title": "How to Put Christmas Lights on Your Mac Screen | Wonderfall",
-        "description": "Hang animated Christmas lights along your Mac’s menu bar in a minute, let them turn Christmas by themselves on December 1 and add snow underneath.",
-        "summary": "Menu bar lights in a minute, a Christmas style that switches on by itself on December 1, your own colors and sway, plus the screen border question"
+        "description": "Put animated Christmas lights on your computer screen: on a Mac they hang along the menu bar in a minute and turn Christmas by themselves on December 1.",
+        "summary": "Menu bar lights in a minute, a Christmas style that switches on by itself on December 1, your own colors and sway, plus which apps put lights around the screen"
       },
       "uk": {
         "title": "Як повісити новорічну гірлянду на екран Mac",
         "footer_label": "Новорічна гірлянда на Mac",
         "meta_title": "Як повісити гірлянду на екран Mac за хвилину | Wonderfall",
-        "description": "Повісьте анімовану гірлянду вздовж рядка меню Mac за хвилину: з 1 грудня вона сама стане різдвяною, а під неї можна додати сніг. Оновлено для 1.6.1.",
-        "summary": "Гірлянда вздовж рядка меню за хвилину, різдвяне оформлення, що вмикається само 1 грудня, свої кольори й вітер, а ще що робити з краєм екрана"
+        "description": "Новорічна гірлянда на екран Mac за хвилину: лампочки вздовж рядка меню самі стають різдвяними 1 грудня, а таблиця показує, хто вішає гірлянду по краях.",
+        "summary": "Гірлянда вздовж рядка меню за хвилину, різдвяне оформлення, що вмикається само 1 грудня, свої кольори й вітер, а ще які застосунки вішають гірлянду навколо екрана"
       },
       "cover": {
         "video": "/videos/garland-showcase.mp4",
