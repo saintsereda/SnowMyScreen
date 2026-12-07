@@ -1,6 +1,63 @@
 {
   "articles": [
     {
+      "slug": "fun-things-macbook-neo",
+      "status": "published",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "en": {
+        "title": "Fun Things to Do With Your New MacBook Neo: Make It Snow, Call Santa and Hang Lights",
+        "footer_label": "Fun things to do with a MacBook Neo",
+        "meta_title": "Fun Things to Do With Your New MacBook Neo | Wonderfall",
+        "description": "Fun things to do with a new MacBook Neo this winter: Apple’s own tips, plus snow that piles up on your windows, Santa, penguins, lights and a snowman.",
+        "summary": "Apple’s best built-in tips for a new MacBook Neo, and a winter layer for its desktop: snow, Santa, penguins, lights and snowmen"
+      },
+      "uk": {
+        "title": "Чим зайнятися на новому MacBook Neo: сніг, Санта і гірлянда на робочому столі",
+        "footer_label": "Чим зайнятися на MacBook Neo",
+        "meta_title": "Чим зайнятися на новому MacBook Neo | Wonderfall",
+        "description": "Чим зайнятися на новому MacBook Neo взимку: поради Apple, а ще сніг, що лягає на вікна, Санта, пінгвіни, гірлянда й сніговик на робочому столі.",
+        "summary": "Найкращі вбудовані поради Apple для нового MacBook Neo і зимовий шар для його робочого столу: сніг, Санта, пінгвіни, гірлянда й сніговики"
+      },
+      "cover": {
+        "video": "/videos/lights-snow-square.mp4",
+        "poster": "/videos/lights-snow-square.jpg",
+        "alt": {
+          "en": "Christmas lights glow along the menu bar while snow falls over open Finder and Spotify windows",
+          "uk": "Гірлянда світиться вздовж рядка меню, а сніг падає на відкриті вікна Finder і Spotify"
+        }
+      },
+      "inline": [
+        {
+          "after": "snow",
+          "video": "/videos/snowplow-square.mp4",
+          "poster": "/videos/snowplow-square.jpg",
+          "caption": {
+            "en": "Cleanup time! sends a snowplow along the bottom of the screen.",
+            "uk": "«Час прибирати!» відправляє снігоочисник уздовж низу екрана."
+          }
+        },
+        {
+          "after": "snowman",
+          "video": "/videos/snowman-building.mp4",
+          "poster": "/videos/snowman-building.jpg",
+          "caption": {
+            "en": "The mitten rolls snowballs along the drift and stacks them into snowmen.",
+            "uk": "Рукавичка котить сніжки по кучугурі й складає з них сніговиків."
+          }
+        },
+        {
+          "after": "visitors",
+          "video": "/videos/penguins-square.mp4",
+          "poster": "/videos/penguins-square.jpg",
+          "caption": {
+            "en": "Three 3D penguins slide across the snow at the bottom of the screen.",
+            "uk": "Троє об’ємних пінгвінів ковзають снігом унизу екрана."
+          }
+        }
+      ]
+    },
+    {
       "slug": "santa-tracker-mac",
       "status": "published",
       "published": "2026-12-06",
