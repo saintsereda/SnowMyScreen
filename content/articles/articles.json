@@ -955,20 +955,20 @@
       "slug": "cozy-winter-mac-desktop",
       "status": "published",
       "published": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-07",
       "en": {
-        "title": "Cozy Winter Desktop for Mac: Snow and Warm Lights Over Your Own Wallpaper",
-        "footer_label": "Cozy winter desktop for Mac",
-        "meta_title": "Cozy Winter Desktop for Mac: Snow and Lights | Wonderfall",
-        "description": "Make a cozy winter desktop on your Mac without a new wallpaper: warm Cozy Evening lights, gentle snow behind your windows and three recipes to start from.",
-        "summary": "Keep your wallpaper, add warm lights and soft snow on top, and pick one of three cozy winter recipes"
+        "title": "Cozy Winter Wallpaper for Mac: Snow and Warm Lights Over Your Own",
+        "footer_label": "Cozy winter wallpaper for Mac",
+        "meta_title": "Winter Wallpaper for Mac with Falling Snow | Wonderfall",
+        "description": "A cozy winter wallpaper for your Mac or MacBook: keep your own snowy photo and add gentle falling snow and warm Cozy Evening lights on top of it.",
+        "summary": "Where to get a winter wallpaper for your Mac, then warm lights and soft snow on top of it, and three cozy winter recipes"
       },
       "uk": {
         "title": "Затишна зимова заставка на ноутбук Mac: сніг і тепла гірлянда поверх ваших шпалер",
         "footer_label": "Затишний зимовий робочий стіл",
         "meta_title": "Затишна зимова заставка на ноутбук Mac | Wonderfall",
-        "description": "Зимова заставка на ноутбук Mac без нових шпалер: тепла гірлянда «Затишний вечір», легкий сніг за вікнами і три готові затишні поєднання для зими.",
-        "summary": "Лишити свої шпалери, додати теплу гірлянду й легкий сніг і обрати одне з трьох затишних поєднань"
+        "description": "Зимові шпалери на макбук і зимова заставка на робочий стіл: лишіть своє фото, а зверху додайте легкий сніг і теплу гірлянду «Затишний вечір».",
+        "summary": "Де взяти зимові шпалери на Mac, як додати поверх них теплу гірлянду й легкий сніг і три затишні зимові поєднання"
       },
       "cover": {
         "video": "/videos/snow-demo-1440p.mp4",
@@ -979,6 +979,15 @@
         }
       },
       "inline": [
+        {
+          "after": "wallpaper",
+          "video": "/videos/snow-1440p.mp4",
+          "poster": "/videos/snow-1440p.jpg",
+          "caption": {
+            "en": "Snow falls over a blue-to-peach gradient wallpaper and settles along the bottom.",
+            "uk": "Сніг падає поверх шпалер із синьо-персиковим градієнтом і осідає внизу."
+          }
+        },
         {
           "after": "recipes",
           "video": "/videos/lights-scenes.mp4",
