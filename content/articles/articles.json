@@ -58,6 +58,45 @@
       ]
     },
     {
+      "slug": "santa-tracker-mac",
+      "status": "published",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "en": {
+        "title": "Santa Tracker on Mac: Follow Santa on Christmas Eve, and Let His Sleigh Fly Across Your Desktop",
+        "footer_label": "Santa tracker on Mac",
+        "meta_title": "Santa Tracker on Mac: How to Follow Santa | Wonderfall",
+        "description": "How to follow Santa on a Mac on Christmas Eve 2026 with NORAD Tracks Santa or Google Santa Tracker, why tracker apps are iPad apps, and how to call Santa over.",
+        "summary": "Where to track Santa on a Mac on December 24, what the Mac App Store tracker apps really are, and how to send Santa’s sleigh across your own desktop"
+      },
+      "uk": {
+        "title": "Де зараз Санта: як стежити за Сантою на Mac у Святвечір і пустити його сани робочим столом",
+        "footer_label": "Трекер Санти на Mac",
+        "meta_title": "Де зараз Санта: трекер Санти на Mac | Wonderfall",
+        "description": "Як стежити за Сантою на Mac у Святвечір 2026: NORAD Tracks Santa чи «Google Де Санта» в браузері, що за трекери в App Store і як покликати Санту на екран.",
+        "summary": "Де стежити за Сантою на Mac 24 грудня, що насправді за трекери в Mac App Store і як пустити сани Санти власним робочим столом"
+      },
+      "cover": {
+        "video": "/videos/santa-flyover.mp4",
+        "poster": "/videos/santa-flyover.jpg",
+        "alt": {
+          "en": "Santa and his reindeer fly across a snowy desktop under the lights",
+          "uk": "Санта з оленями летить над засніженим робочим столом під гірляндою"
+        }
+      },
+      "inline": [
+        {
+          "after": "sleigh",
+          "video": "/videos/santa-square.mp4",
+          "poster": "/videos/santa-square.jpg",
+          "caption": {
+            "en": "Santa and his reindeer, drawn in 3D, fly over open windows.",
+            "uk": "Об’ємний Санта з оленями пролітає над відкритими вікнами."
+          }
+        }
+      ]
+    },
+    {
       "slug": "cherry-blossom-mac-desktop",
       "status": "published",
       "published": "2026-12-04",
