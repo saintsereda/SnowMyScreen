@@ -679,20 +679,20 @@
       "slug": "snowy-let-it-snow-alternative-mac",
       "status": "published",
       "published": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-12-08",
       "en": {
-        "title": "Snowy and Let It Snow for Mac: An Alternative Where Snow Piles Up and You Can Shovel It",
+        "title": "Let It Snow and Snowy for Mac: Which Snow App Is Which, and an Alternative You Can Shovel",
         "footer_label": "Snowy and Let It Snow alternative",
-        "meta_title": "Let It Snow and Snowy Mac Apps: An Alternative | Wonderfall",
-        "description": "Snowy! is free and Let It Snow costs US$4.99. What each does with snow, checked November 28, 2026, and Wonderfall: snow that piles up for you to shovel.",
-        "summary": "What the Snowy! and Let It Snow apps do with snow, whether Let It Snow is still updated and how Wonderfall compares, checked in November 2026"
+        "meta_title": "Let It Snow, Let It Snow Desktop, Snowy for Mac | Wonderfall",
+        "description": "Let It Snow costs US$4.99; Let It Snow Desktop, by another developer, and Snowy! are free (checked December 8, 2026). Wonderfall adds snow you can shovel.",
+        "summary": "Which Let It Snow app is which, whether Let It Snow is still updated, what Snowy! does with snow and how Wonderfall compares, checked in December 2026"
       },
       "uk": {
-        "title": "Snowy і Let It Snow для Mac: альтернатива, де сніг накопичується і його можна розкопати",
+        "title": "Let It Snow і Snowy для Mac: який застосунок який і альтернатива, де сніг можна розкопати",
         "footer_label": "Альтернатива Snowy і Let It Snow",
-        "meta_title": "Snowy і Let It Snow для Mac: альтернатива | Wonderfall",
-        "description": "Snowy! безкоштовний, Let It Snow коштує 4,99 долара. Що кожен із них робить зі снігом станом на 28 листопада 2026 року і як сніг накопичується у Wonderfall.",
-        "summary": "Що Snowy! і Let It Snow роблять зі снігом, чи оновлюється Let It Snow і чим від них відрізняється Wonderfall, перевірено в листопаді 2026 року"
+        "meta_title": "Let It Snow, Let It Snow Desktop, Snowy для Mac | Wonderfall",
+        "description": "Let It Snow коштує 4,99 долара, а Let It Snow Desktop іншого розробника і Snowy! безкоштовні (8 грудня 2026). Плюс Wonderfall, де сніг розкопують лопатою.",
+        "summary": "Який Let It Snow який, чи оновлюється Let It Snow, що Snowy! робить зі снігом і чим від них відрізняється Wonderfall, перевірено в грудні 2026 року"
       },
       "cover": {
         "video": "/videos/cleaning-snow.mp4",
@@ -708,17 +708,26 @@
           "video": "/videos/window-snow.mp4",
           "poster": "/videos/window-snow.jpg",
           "caption": {
-            "en": "Snow settles on top of a window and slides off when you move it.",
-            "uk": "Сніг лягає на верхній край вікна й обсипається, коли вікно рухають."
+            "en": "Snow settles on top of a window and slides off when you drag it quickly.",
+            "uk": "Сніг лягає на верхній край вікна й обсипається, коли вікно різко рухають."
+          }
+        },
+        {
+          "after": "clear",
+          "video": "/videos/snowplow-square.mp4",
+          "poster": "/videos/snowplow-square.jpg",
+          "caption": {
+            "en": "Cleanup time! sends a snowplow along the bottom of the screen.",
+            "uk": "«Час прибирати!» відправляє снігоочисник уздовж низу екрана."
           }
         },
         {
           "after": "play",
-          "video": "/videos/snowman-wardrobe-square.mp4",
-          "poster": "/videos/snowman-wardrobe-square.jpg",
+          "video": "/videos/snowman-building.mp4",
+          "poster": "/videos/snowman-building.jpg",
           "caption": {
-            "en": "In the Snowman Wardrobe, a new hat and buttons show on the 3D snowman right away; Santa Hat is second in the Hat tab.",
-            "uk": "У гардеробі сніговика нова шапка й ґудзики одразу з’являються на об’ємному сніговику, а Шапка Санти друга на вкладці «Головний убір»."
+            "en": "The mitten rolls snowballs along the drift and stacks them into snowmen.",
+            "uk": "Рукавичка котить сніжки по кучугурі й складає з них сніговиків."
           }
         }
       ]
