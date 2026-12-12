@@ -1,6 +1,63 @@
 {
   "articles": [
     {
+      "slug": "winter-theme-mac",
+      "status": "published",
+      "published": "2026-12-12",
+      "updated": "2026-12-12",
+      "en": {
+        "title": "Winter Theme for Mac and MacBook: Snow, Winter Night Lights and a Snowman That Stay After Christmas",
+        "footer_label": "Winter theme for Mac",
+        "meta_title": "Winter Theme for Mac: A Snow Theme for MacBook | Wonderfall",
+        "description": "macOS has no winter theme. Build one on your Mac or MacBook: falling snow, Winter Night lights and a snowman that stay on the desktop after Christmas.",
+        "summary": "What macOS can change, a snow theme in seven steps, winter lights instead of Christmas ones, and how to switch after the holidays"
+      },
+      "uk": {
+        "title": "Зимова тема для Mac і MacBook: сніг, гірлянда «Зимова ніч» і сніговик, які лишаються після Різдва",
+        "footer_label": "Зимова тема для Mac",
+        "meta_title": "Зимова тема для Mac і MacBook: снігова тема | Wonderfall",
+        "description": "Зимової теми в macOS немає, але її можна зібрати: сніг на екрані, гірлянда «Зимова ніч» і сніговик, які лишаються на робочому столі й після Різдва.",
+        "summary": "Що змінює сама macOS, снігова тема за сім кроків, зимова гірлянда замість різдвяної і як перейти від Різдва до зими"
+      },
+      "cover": {
+        "video": "/videos/snow-1440p.mp4",
+        "poster": "/videos/snow-1440p.jpg",
+        "alt": {
+          "en": "Snow falls over a wallpaper that fades from blue at the top to warm peach at the bottom",
+          "uk": "Сніг падає поверх шпалер, що переходять від синього вгорі до теплого персикового внизу"
+        }
+      },
+      "inline": [
+        {
+          "after": "snow-theme",
+          "video": "/videos/window-snow.mp4",
+          "poster": "/videos/window-snow.jpg",
+          "caption": {
+            "en": "Snow settles on the top edge of a window and slides off when the window is dragged quickly.",
+            "uk": "Сніг осідає на верхньому краї вікна й зісковзує, коли вікно швидко тягнуть (на записі англійський інтерфейс)."
+          }
+        },
+        {
+          "after": "lights",
+          "video": "/videos/lights-scenes.mp4",
+          "poster": "/videos/lights-scenes.jpg",
+          "caption": {
+            "en": "In Settings > Lights, clicking Winter Night turns the string into white and pale blue pine-tree bulbs; the clip then switches to Cozy Evening, Spring Bloom and Celebration.",
+            "uk": "У розділі «Гірлянда» клік по «Зимовій ночі» перетворює гірлянду на білі й блакитні лампочки-ялинки; далі на записі «Затишний вечір», «Весняний цвіт» і «Свято» (інтерфейс англійською)."
+          }
+        },
+        {
+          "after": "snowman",
+          "video": "/videos/snowman-building.mp4",
+          "poster": "/videos/snowman-building.jpg",
+          "caption": {
+            "en": "The mitten rolls snowballs along the drift and stacks them into a snowman on a snowy winter wallpaper.",
+            "uk": "Рукавичка накатує сніжки по кучугурі й складає з них сніговика на зимових шпалерах."
+          }
+        }
+      ]
+    },
+    {
       "slug": "fun-things-macbook-neo",
       "status": "published",
       "published": "2026-12-06",
