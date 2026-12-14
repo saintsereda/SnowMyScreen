@@ -51,7 +51,7 @@ def target(path):
     return p/'index.html' if path.endswith('/') or p.is_dir() else p
 pages={}
 for p in ROOT.rglob('*.html'):
-    if any(part in {'content','.git','node_modules'} for part in p.relative_to(ROOT).parts):continue
+    if any(part in {'content','.git','node_modules','dist'} for part in p.relative_to(ROOT).parts):continue
     page=Page();page.feed(p.read_text());pages[p.resolve()]=page
 expected=3*len(LANGS)+len(FULL_LANGS)*(2+len(ARTICLES))+1
 assert len(pages)==expected+1, f'Expected {expected} generated pages plus 404; got {len(pages)}'

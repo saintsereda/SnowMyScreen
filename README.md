@@ -45,17 +45,15 @@ For a phone preview, start the server with `python3 -m http.server 8000 --bind 0
 
 New content is present in the HTML without JavaScript. The website supports English at `/` and Ukrainian at `/uk/`. Each page has its own canonical URL and reciprocal `en`/`uk` hreflang. The preview and rotating headline honor reduced motion and pause off screen and in hidden tabs.
 
-The website brand is Wonderfall. GitHub Pages serves `getwonderfall.com` from branch `main` of `saintsereda/SnowMyScreen`. `content/site.json` and `CNAME` use that domain; a push to `main` publishes changes. The existing App Store destination and consent storage identifiers stay unchanged. Canonical URLs, EN/UK hreflang, social metadata, schema IDs, RSS, sitemap and the AI source index use the configured origin. The validator checks that it matches the local `CNAME`. The generator versions CSS, homepage JavaScript, navigation JavaScript and icon URLs by file content; regenerate pages after editing them.
+The website brand is Wonderfall. Cloudflare Workers serves `getwonderfall.com` from branch `main` of `saintsereda/SnowMyScreen` (since 2026-12-14, see Hosting); GitHub Pages still builds as a fallback. `content/site.json` and `CNAME` use that domain; a push to `main` publishes changes. The existing App Store destination and consent storage identifiers stay unchanged. Canonical URLs, EN/UK hreflang, social metadata, schema IDs, RSS, sitemap and the AI source index use the configured origin. The validator checks that it matches the local `CNAME`. The generator versions CSS, homepage JavaScript, navigation JavaScript and icon URLs by file content; regenerate pages after editing them.
 
-DNS points the apex domain to GitHub Pages and `www` to `saintsereda.github.io`. The GitHub Pages custom domain is `getwonderfall.com`, and the remote `main` branch carries the matching `CNAME` and canonical metadata (checked 2026-11-09). `www` redirects to the apex; plain `http://` is not yet redirected to HTTPS. The old `snowmyscreen.app` domain returns a GitHub Pages 404. The [official DNS records](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) are:
+### Hosting
 
-| Type | Host | Value |
-| --- | --- | --- |
-| A | @ | 185.199.108.153 |
-| A | @ | 185.199.109.153 |
-| A | @ | 185.199.110.153 |
-| A | @ | 185.199.111.153 |
-| CNAME | www | saintsereda.github.io |
+- `wrangler.jsonc` deploys the Worker `getwonderfall-com`. `node cloudflare/build.mjs` copies the public part of the repo to `dist/site`; `content`, `scripts`, `src`, `tests` stay private.
+- `cloudflare/worker.js` keeps the GitHub Pages addresses (`/privacy.html` and `/privacy` both open, `/blog` redirects to `/blog/`), redirects `http` and `www` to `https://getwonderfall.com`, and answers byte ranges for video, which Safari needs.
+- Files over 25 MiB are skipped with a warning: Cloudflare does not accept them.
+- `cloudflare/_headers` keeps the `workers.dev` copy out of search engines.
+- DNS is on Cloudflare, the domain is registered at Namecheap. Keep the `google-site-verification` TXT record: Search Console depends on it. The proxied A and `www` records still point to GitHub, so turning the proxy off returns the site to GitHub Pages.
 
 A push to `main` triggers the production deployment.
 
