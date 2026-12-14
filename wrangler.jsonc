@@ -1,0 +1,19 @@
+{
+  "name": "getwonderfall-com",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    // Made by `node cloudflare/build.mjs`, which the Cloudflare build runs first.
+    "directory": "./dist/site",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "getwonderfall.com/*", "zone_name": "getwonderfall.com" },
+    { "pattern": "www.getwonderfall.com/*", "zone_name": "getwonderfall.com" }
+  ]
+}
