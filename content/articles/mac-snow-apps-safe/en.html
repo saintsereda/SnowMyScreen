@@ -1,0 +1,76 @@
+<p class="answer">Snow apps for Mac are safe if you get them from a source you can check. Apple reviews every app in the Mac App Store, and macOS checks an app from a website for a known developer and Apple’s notarization before it opens. Find out who makes the app and which permissions it wants, and don’t override a macOS warning for one you can’t trace.</p>
+<p>You see snow pile up on someone’s MacBook in a video, you look for the app, and you find several sites offering something like it. I make one of these apps, Wonderfall, so I’m not neutral, and you won’t find verdicts on other people’s apps here. What you get is a check you can do yourself in a few minutes. It is built on Apple’s own support pages, which I read on December 14, 2026; the Mac User Guide pages are the ones for macOS 27.</p>
+<nav class="article-toc" aria-label="In this guide"><strong>In this guide</strong><a href="#safe">Are they safe?</a><a href="#macos">What macOS checks</a><a href="#check">Before you download</a><a href="#permissions">Accessibility and Screen Recording</a><a href="#warning">Unknown developer warnings</a><a href="#remove">Removing an app</a><a href="#wonderfall">What Wonderfall asks for</a><a href="#questions">Common questions</a><a href="#start">Where to start</a></nav>
+<h2 id="safe">Are snow apps for Mac safe?</h2>
+<p>A snow app for Mac is as safe as the place you got it from and the developer behind it, because it is ordinary software that runs on your Mac like any other app.</p>
+<p>The snow itself asks for very little. Wonderfall, for example, draws it on a transparent layer over your desktop, and your clicks go straight through to your apps. So the things to look at are the download, its maker and the permissions, and the same goes for Christmas lights, trees and Santa apps. None of it comes from Apple: <a href="__HOME__blog/macbook-christmas-update/">there is no official Christmas or snow update for the Mac</a>, and a website that offers you one is a good reason to close the tab.</p>
+<h2 id="macos">What does macOS check before a snow app opens?</h2>
+<p>macOS checks an app from a website for a registered developer’s signature and for notarization, while an App Store app has already been reviewed and signed by Apple.</p>
+<p>The table sums up what Apple says in <a href="https://support.apple.com/en-us/102445">Safely open apps on your Mac</a> (published May 27, 2026, checked December 14, 2026):</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Where the app comes from</th><th>What has been checked</th><th>What you see the first time</th></tr></thead>
+<tbody>
+<tr><th scope="row">Mac App Store</th><td>Apple reviews each app before accepting it and signs it, and can quickly remove it from the store if there is a problem</td><td>No question about a download from the internet: that one is for apps from outside the store</td></tr>
+<tr><th scope="row">A website, signed and notarized</th><td>The developer is identified and the app hasn’t been altered; Apple checked it for malicious software and found none</td><td>Your Mac asks whether you’re sure you want to open it</td></tr>
+<tr><th scope="row">A website, unknown developer or not notarized</th><td>macOS can’t verify who made the app or that it is free of malware</td><td>A warning, and the app doesn’t open unless you override your security settings</td></tr>
+</tbody>
+</table></div>
+<p>Notarization is an automatic scan for malicious code; <a href="https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution" rel="nofollow">as Apple tells developers</a>, it is not App Review. How the app behaves and what it does with your data is still for you to find out.</p>
+<h2 id="check">What should you check before you download a snow app?</h2>
+<p>Check whether the app is in the Mac App Store, who makes it, how you pay, whether it is notarized and which permissions it needs; a serious developer answers all of that on one page.</p>
+<ol>
+<li><strong>Search the Mac App Store first.</strong> Apple calls it the safest place to get apps for your Mac. If the app from the video is there, get it there.</li>
+<li><strong>Otherwise, find the developer’s own page.</strong> Go to the site or GitHub repository the developer links to, not to a download portal or somebody’s repost of the file.</li>
+<li><strong>Look for a person or a company.</strong> A name, a contact address and a privacy policy. If the page names nobody, there is nobody to ask when something breaks.</li>
+<li><strong>Read how you pay.</strong> Once or every month, for how many computers, and what happens if you want your money back. For App Store purchases, you <a href="https://support.apple.com/en-us/118223">ask Apple for a refund</a>, which it may grant; on a website, look for the refund terms before you pay.</li>
+<li><strong>Look for “signed and notarized by Apple”.</strong> Developers usually say it near the download button or in the README. Some free projects openly say they aren’t notarized, and then macOS will warn you.</li>
+<li><strong>Check the permissions.</strong> If the page says the app needs Accessibility or Screen Recording, it should also say what for.</li>
+</ol>
+<p>If you are still choosing, <a href="__HOME__blog/snow-apps-mac/">our comparison of snow apps for Mac</a> lists where each one is sold and which websites say their apps are notarized.</p>
+<h2 id="permissions">Why would a snow app ask for Accessibility or Screen Recording?</h2>
+<p>A decoration app may ask for Accessibility to find your Dock or windows, and for Screen Recording if it captures what’s on the screen, but both permissions give it much more than falling snow needs, so allow them only for a developer you trust.</p>
+<p>The reason can be perfectly ordinary. The maker of the Christmas lights app Festivitas, for example, writes on <a href="https://mac.festivitas.app" rel="nofollow">its download page</a> that the app needs the permission to locate your Dock and follow your windows as they move, and that the menu bar lights, falling snow and pointer effects still work without it. That is the kind of explanation to look for. This is what each permission means, according to Apple:</p>
+<ul>
+<li><strong>Accessibility</strong> lets an app access and control your Mac. Apple adds that you also give the app access to your contacts, calendar and other information, and says to <a href="https://support.apple.com/guide/mac-help/mh43185/mac">grant it only to apps you know and trust</a>.</li>
+<li><strong>System &amp; App Protection Override</strong> is a new name to know. It arrives with macOS 27.3, which was <a href="https://developer.apple.com/news/releases/" rel="nofollow">still a release candidate</a> on December 14, 2026. Apple <a href="https://developer.apple.com/news/?id=oqng0zjk" rel="nofollow">splits Device Control and Data Access</a> into this setting and Accessibility, so a decoration app may ask for the new one. You can then <a href="https://support.apple.com/en-us/149699">choose which apps it may control</a>. If you let it bypass the protection completely, Apple warns, it can see every window and capture every keystroke.</li>
+<li><strong>Screen &amp; System Audio Recording</strong> lets an app <a href="https://support.apple.com/guide/mac-help/mchld6aa7d23/mac">access and record your screen and audio</a>. Snow that lands on windows doesn’t have to need it: Wonderfall reads only where your windows are.</li>
+<li><strong>Location Services</strong> makes sense when the snow follows the real weather. It should be your choice, and you can <a href="https://support.apple.com/guide/mac-help/mh35873/mac">turn it off for each app</a>.</li>
+</ul>
+<p>All of these are in System Settings &gt; <strong>Privacy &amp; Security</strong>. If a request surprises you, click <strong>Deny</strong>, read the developer’s page and decide later.</p>
+<h2 id="warning">What if macOS warns you about an unknown developer?</h2>
+<p>Don’t open the app, and look for a version in the Mac App Store or another app instead: according to Apple, overriding security settings to open an app is the most common way a Mac gets infected with malware.</p>
+<p>That sentence is from <a href="https://support.apple.com/guide/mac-help/mh40616/mac">Apple’s guide to apps from unknown developers</a>. Not every message means the same thing, though:</p>
+<ul>
+<li><strong>“Are you sure you want to open it?”</strong> is the normal question for an app from an identified developer that you downloaded from the internet. If you know where you got it, you can go on.</li>
+<li><strong>Apple can’t check the app, or the developer can’t be verified.</strong> Close the message and write to the developer. You can still open the app with <strong>Open Anyway</strong> in System Settings &gt; <strong>Privacy &amp; Security</strong> for about an hour after you tried, but Apple says to do that only if you are certain the app comes from a trustworthy source and hasn’t been tampered with.</li>
+<li><strong>The app will damage your computer.</strong> Stop there. macOS has found malicious content, or the app’s authorization has been revoked. Known malware goes to the Trash by itself.</li>
+</ul>
+<p>Be careful with a site that teaches you to click past the warning but never says who made the app. The same goes for a Christmas screen saver from an old page; <a href="__HOME__blog/christmas-screensaver-mac/">the Christmas screensaver guide</a> shows how to make one from your own photos instead.</p>
+<h2 id="remove">How do you remove a snow app you don’t trust?</h2>
+<p>Quit the app, drag it from Applications to the Trash, then turn off its permissions and check that nothing of it still opens when you log in.</p>
+<ol>
+<li><strong>Quit it.</strong> Snow apps often live in the menu bar, so look for the icon there.</li>
+<li><strong>Delete it.</strong> In the Finder, open <strong>Applications</strong>. If the app has its own folder with an uninstaller, run that; otherwise drag the app to the Trash (<a href="https://support.apple.com/guide/mac-help/mh35835/mac">Apple’s steps</a>).</li>
+<li><strong>Take back the permissions.</strong> In System Settings &gt; <strong>Privacy &amp; Security</strong>, look for the app under <strong>Accessibility</strong> (or the newer names above) and <strong>Screen &amp; System Audio Recording</strong>, and turn it off or remove it if it is still listed.</li>
+<li><strong>Check what opens at login.</strong> In System Settings &gt; <strong>General</strong> &gt; <strong>Login Items &amp; Extensions</strong>, look for the app under <strong>Open at Login</strong> and <strong>App Background Activity</strong> (<a href="https://support.apple.com/guide/mac-help/mtusr003/mac">Apple’s page about these settings</a>).</li>
+<li><strong>Empty the Trash.</strong></li>
+</ol>
+<h2 id="wonderfall">What does Wonderfall ask for?</h2>
+<p>Wonderfall comes from the Mac App Store, needs no account, shows no ads, and asks for your location only if you turn on weather matching.</p>
+<ul>
+<li><strong>Where you get it.</strong> Only in the <a href="https://apps.apple.com/app/id6755106853">Mac App Store</a>: US$3.99 once in the US, no subscription and no license key. I’m Andrew Sereda, an independent developer, and you can reach me through <a href="__HOME__support/">the support page</a>.</li>
+<li><strong>Snow on your windows.</strong> To let snow settle on them, Wonderfall reads where your windows are, never their titles or what’s in them. It needs no Screen Recording permission.</li>
+<li><strong>Location.</strong> macOS asks about it only when you turn on <strong>Automatically match local weather</strong>, which picks snow or rain with Apple WeatherKit and your approximate location. Everything else works without it.</li>
+<li><strong>Your own images.</strong> If you make your own pictures fall instead of snowflakes, they stay on your Mac.</li>
+<li><strong>Statistics and crash reports.</strong> The app sends anonymous usage statistics, which never include images, file names, location or weather data. Turn them off in Settings &gt; <strong>General</strong> with <strong>Share anonymous usage statistics</strong>. It also sends crash and error reports, session data and a sample of performance data, which can include the app version and details about your Mac and macOS. <a href="__HOME__privacy.html">The privacy policy</a> lists all of it.</li>
+</ul>
+<p>For everything it does with snow once it is installed, from drifts to the shovel, see <a href="__HOME__blog/mac-desktop-effects/">how to make it snow on your Mac</a>.</p>
+<h2 id="questions">Common questions</h2>
+<h3>Are free snow apps less safe than paid ones?</h3>
+<p>The price doesn’t tell you. A free app in the Mac App Store goes through the same review as a paid one, and a free app from a website needs the same look at its developer, notarization and permissions.</p>
+<h3>Is every app in the Mac App Store safe?</h3>
+<p>No check is a guarantee, but Apple reviews each app and can remove it if a problem turns up. Read the <strong>App Privacy</strong> section on the app’s page before you install it: it lists <a href="https://support.apple.com/en-us/102399">some of the data types the app may collect</a>, as reported by the developer.</p>
+<h3>What about one particular app, such as KoiArt or CozyMac?</h3>
+<p>I don’t rate other developers’ apps. Both are sold on their own websites with a key sent by email, and you can read what those sites say in <a href="__HOME__blog/koiart-cozymac-alternative-mac/">the KoiArt guide</a> and <a href="__HOME__blog/cozymac-alternative-mac/">the CozyMac guide</a>. Then go through the six checks above.</p>
+<h2 id="start">Where should you start?</h2>
+<p>Search the Mac App Store for the app you saw, and if it isn’t there, spend a minute on the developer’s page before you download anything. If you’d rather skip the detective work, <a href="https://apps.apple.com/app/id6755106853">get Wonderfall from the Mac App Store</a>, pick Snow in Settings &gt; <strong>Weather</strong> and turn on <strong>Snow accumulation</strong> in <strong>Surface and tools</strong>. With the <strong>Full screen</strong> weather area and the <strong>Over windows</strong> layer, the snow settles on your windows while you work.</p>
