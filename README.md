@@ -1,6 +1,6 @@
 # Wonderfall website
 
-Static HTML/CSS/JavaScript deployed by GitHub Pages from `main`. Publishing happens on push to `main`; review locally before publishing.
+Static HTML/CSS/JavaScript served by Cloudflare Workers from `main`, with GitHub Pages (source: branch `main`) as a fallback copy. Publishing happens on push to `main`; review locally before publishing.
 
 ## Edit and generate
 
@@ -79,7 +79,7 @@ Add localized article sources, then extend the article definitions in `scripts/b
 
 `llms.txt` is an optional content index, not a Google indexing requirement or a ranking guarantee. Imported App Store reviews and their regional score are displayed with attribution, but are not republished as `Review` or `AggregateRating` JSON-LD: [Google's review guidelines](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) prohibit aggregating ratings from other websites. The visible FAQ and corresponding schema stay synchronized. [Google's AI guidance](https://developers.google.com/search/docs/appearance/ai-features) calls for accessible, helpful text and matching structured data rather than special AI markup.
 
-The Pages workflow regenerates and validates the site, then rejects stale generated outputs before deployment. Local checks do not submit URLs to Google or Bing, verify domain ownership, measure field Core Web Vitals or guarantee indexing and AI citations. Those production checks remain separate from this local preparation.
+The `Validate site` workflow (`.github/workflows/static.yml`) regenerates and validates the site on every push to `main` and fails on stale generated outputs. It does not deploy: Cloudflare Workers Builds publishes `main`, and GitHub Pages rebuilds its fallback copy from the branch by itself. Local checks do not submit URLs to Google or Bing, verify domain ownership, measure field Core Web Vitals or guarantee indexing and AI citations. Those production checks remain separate from this local preparation.
 
 ## Effect videos
 
