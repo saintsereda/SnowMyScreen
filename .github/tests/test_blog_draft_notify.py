@@ -59,40 +59,66 @@ class Sections(unittest.TestCase):
         self.assertNotIn("Intro", " ".join(s.values()))
 
 
+PR_URL = "https://github.com/saintsereda/SnowMyScreen/pull/7"
+
+
 class Message(unittest.TestCase):
     def setUp(self):
-        self.msg = n.build_message("PR title", "https://github.com/x/y/pull/7", BODY)
+        self.msg = n.build_message("PR title", PR_URL, BODY)
 
-    def test_carries_every_field_and_link(self):
-        for text in ("Christmas apps for Mac in 2026", "honest roundup", "Різдво, опублікувати до 2026-12-05",
-                     "christmas apps for mac", "best Christmas apps", "Seasonal peak",
-                     "record snow over a browser window", "https://github.com/x/y/pull/7"):
-            self.assertIn(text, self.msg)
+    def test_short_layout(self):
+        self.assertEqual(self.msg, "\n".join([
+            "❄️ <b>Нова чернетка: Christmas apps for Mac in 2026</b>",
+            "",
+            "An honest roundup of festive desktop apps for December.",
+            "",
+            "Порівняння · christmas apps for mac · Різдво, опублікувати до 2026-12-05",
+        ]))
+
+    def test_details_stay_in_the_pr(self):
+        for text in ("best Christmas apps", "Seasonal peak", "record snow", "GEO", "Цінність", "Медіа", PR_URL):
+            self.assertNotIn(text, self.msg)
+
+    def test_link_is_kept_when_there_are_no_buttons(self):
+        self.assertIn("https://example.com/pr", n.build_message("t", "https://example.com/pr", BODY))
+
+    def test_description_is_one_short_sentence(self):
+        body = BODY.replace("An honest roundup of festive desktop apps for December.",
+                            "First sentence. " + "word " * 80 + "\n\nSecond paragraph.")
+        msg = n.build_message("t", PR_URL, body)
+        self.assertIn("\nFirst sentence.\n", msg)
+        self.assertNotIn("Second paragraph", msg)
+        long = BODY.replace("An honest roundup of festive desktop apps for December.", "word " * 80)
+        line = n.build_message("t", PR_URL, long).split("\n")[2]
+        self.assertLessEqual(len(line), 160)
+        self.assertTrue(line.endswith("…"))
 
     def test_seasonal_draft_is_marked(self):
         self.assertTrue(self.msg.startswith("❄️"))
 
     def test_evergreen_is_not_marked(self):
         body = BODY.replace("Різдво, опублікувати до 2026-12-05", "вічнозелена")
-        self.assertTrue(n.build_message("t", "u", body).startswith("📝"))
+        self.assertTrue(n.build_message("t", PR_URL, body).startswith("📝"))
 
     def test_nothing_unconfirmed_is_left_out(self):
         self.assertNotIn("Не підтверджено", self.msg)
 
-    def test_unconfirmed_claims_are_shown(self):
-        body = BODY.replace("## Не підтверджено\nнічого", "## Не підтверджено\n- competitor price")
-        self.assertIn("competitor price", n.build_message("t", "u", body))
+    def test_unconfirmed_claims_are_counted(self):
+        def with_unconfirmed(text):
+            return n.build_message("t", PR_URL, BODY.replace("## Не підтверджено\nнічого", "## Не підтверджено\n" + text))
+        self.assertIn("⚠️ Не підтверджено: 1 пункт", with_unconfirmed("- competitor price"))
+        self.assertIn("⚠️ Не підтверджено: 2 пункти", with_unconfirmed("- a\n- b"))
+        self.assertIn("⚠️ Не підтверджено: 5 пунктів", with_unconfirmed("- a\n- b\n- c\n- d\n- e"))
+        self.assertIn("⚠️ Не підтверджено: 1 пункт", with_unconfirmed("one paragraph without bullets"))
+        self.assertNotIn("competitor price", with_unconfirmed("- competitor price"))
 
     def test_html_is_escaped(self):
         body = BODY.replace("Christmas apps for Mac in 2026", "A <b> & B")
-        self.assertIn("A &lt;b&gt; &amp; B", n.build_message("t", "u", body))
+        self.assertIn("A &lt;b&gt; &amp; B", n.build_message("t", PR_URL, body))
 
     def test_missing_sections_are_skipped(self):
-        msg = n.build_message("Fallback title", "u", "## SEO-запит\nrain on desktop\n")
-        self.assertTrue(msg.startswith("📝"))
-        self.assertIn("Fallback title", msg)
-        self.assertNotIn("GEO", msg)
-        self.assertNotIn("Медіа", msg)
+        msg = n.build_message("Fallback title", PR_URL, "## SEO-запит\nrain on desktop\n")
+        self.assertEqual(msg, "📝 <b>Нова чернетка: Fallback title</b>\n\nrain on desktop")
 
 
 if __name__ == "__main__":
