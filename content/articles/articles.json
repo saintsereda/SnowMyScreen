@@ -668,20 +668,20 @@
       "slug": "snowhush-alternative-mac",
       "status": "published",
       "published": "2026-11-29",
-      "updated": "2026-12-11",
+      "updated": "2026-12-21",
       "en": {
         "title": "Snowhush for Mac and Windows: Where to Download It, and What Wonderfall Adds",
         "footer_label": "Snowhush alternative",
-        "meta_title": "Snowhush for Mac and Windows: Where to Download | Wonderfall",
-        "description": "Snowhush is free for Mac, Windows and Linux: get it from snowhush.app or GitHub, or the Microsoft Store on Windows. What 0.15 changed and what Wonderfall adds.",
-        "summary": "Where to download the free Snowhush app for Mac and Windows, what version 0.15 changed and how Wonderfall compares, checked in December 2026"
+        "meta_title": "Snowhush for Mac & Windows: Free Download Links | Wonderfall",
+        "description": "Snowhush (Snow Hush) 0.15 is free: the Mac .dmg is on snowhush.app and GitHub, Windows is in the Microsoft Store. Checked Dec 2026, plus a MacBook alternative.",
+        "summary": "Where to download the free Snowhush app for Mac and Windows, whether it runs on iPad or Linux, what version 0.15 changed and how Wonderfall compares, checked in December 2026"
       },
       "uk": {
         "title": "Snowhush для Mac і Windows: де завантажити й що додає Wonderfall",
         "footer_label": "Альтернатива Snowhush",
         "meta_title": "Snowhush для Mac і Windows: де завантажити | Wonderfall",
         "description": "Snowhush безкоштовний для Mac, Windows і Linux: беріть його із snowhush.app чи GitHub, на Windows ще з Microsoft Store. Що нового в 0.15 і що додає Wonderfall.",
-        "summary": "Де завантажити безкоштовний Snowhush для Mac і Windows, що змінила версія 0.15 і чим від нього відрізняється Wonderfall, перевірено в грудні 2026 року"
+        "summary": "Де завантажити безкоштовний Snowhush для Mac і Windows, чи є він для iPad і Linux, що змінила версія 0.15 і чим від нього відрізняється Wonderfall, перевірено в грудні 2026 року"
       },
       "cover": {
         "video": "/videos/window-snow.mp4",
@@ -1049,20 +1049,20 @@
       "slug": "cozy-winter-mac-desktop",
       "status": "published",
       "published": "2026-11-25",
-      "updated": "2026-12-07",
+      "updated": "2026-12-21",
       "en": {
         "title": "Cozy Winter Wallpaper for Mac: Snow and Warm Lights Over Your Own",
         "footer_label": "Cozy winter wallpaper for Mac",
         "meta_title": "Winter Wallpaper for Mac with Falling Snow | Wonderfall",
-        "description": "A cozy winter wallpaper for your Mac or MacBook: keep your own snowy photo and add gentle falling snow and warm Cozy Evening lights on top of it.",
-        "summary": "Where to get a winter wallpaper for your Mac, then warm lights and soft snow on top of it, and three cozy winter recipes"
+        "description": "A cozy winter wallpaper for your Mac or MacBook Air: keep your own snowy photo and add gentle falling snow and warm Cozy Evening lights that last into January.",
+        "summary": "Where to get a winter wallpaper for your Mac, then warm lights and soft snow on top of it, three cozy winter recipes and how to keep it all through January"
       },
       "uk": {
         "title": "Затишна зимова заставка на ноутбук Mac: сніг і тепла гірлянда поверх ваших шпалер",
         "footer_label": "Затишний зимовий робочий стіл",
         "meta_title": "Затишна зимова заставка на ноутбук Mac | Wonderfall",
         "description": "Зимові шпалери на макбук і зимова заставка на робочий стіл: лишіть своє фото, а зверху додайте легкий сніг і теплу гірлянду «Затишний вечір».",
-        "summary": "Де взяти зимові шпалери на Mac, як додати поверх них теплу гірлянду й легкий сніг і три затишні зимові поєднання"
+        "summary": "Де взяти зимові шпалери на Mac, як додати поверх них теплу гірлянду й легкий сніг, три затишні зимові поєднання і як лишити все це на січень"
       },
       "cover": {
         "video": "/videos/snow-demo-1440p.mp4",
@@ -1098,6 +1098,15 @@
           "caption": {
             "en": "Desktop only: the snow falls behind the browser window, in front of your own wallpaper.",
             "uk": "«Тільки на робочому столі»: сніг падає позаду вікна браузера, перед вашими шпалерами."
+          }
+        },
+        {
+          "after": "after",
+          "video": "/videos/penguins-square.mp4",
+          "poster": "/videos/penguins-square.jpg",
+          "caption": {
+            "en": "No Christmas needed: three penguins slide across the snow at the bottom of the screen.",
+            "uk": "Різдво для цього не потрібне: троє пінгвінів ковзають снігом унизу екрана."
           }
         }
       ]
