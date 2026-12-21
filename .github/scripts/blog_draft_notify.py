@@ -59,6 +59,21 @@ def build_message(title, url, body):
     return "\n".join(lines)
 
 
+def buttons(url):
+    """Merge and open buttons for this repo's draft PR, or None for any other url.
+
+    The merge button is handled by the Midweek Ops bot (src/worker/modules/telegram/callbacks/pr.ts),
+    which knows this repo as `wonderfall`; keep the data format in step with it.
+    """
+    match = re.fullmatch(r"https://github\.com/saintsereda/SnowMyScreen/pull/(\d+)", url or "")
+    if not match:
+        return None
+    return {"inline_keyboard": [[
+        {"text": "✅ Змерджити", "callback_data": "pr:merge:wonderfall:%s" % match.group(1)},
+        {"text": "Відкрити PR", "url": url},
+    ]]}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--title", required=True)
@@ -74,7 +89,7 @@ def main():
         if not a.dry_run:
             print("TELEGRAM_TOKEN or TELEGRAM_CHAT_ID missing: printed instead of sent", file=sys.stderr)
         return
-    telegram.send_telegram(message, token, chat)
+    telegram.send_telegram(message, token, chat, reply_markup=buttons(a.url))
 
 
 if __name__ == "__main__":
