@@ -1647,12 +1647,12 @@
       "slug": "christmas-theme-mac",
       "status": "published",
       "published": "2026-11-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-20",
       "en": {
         "title": "Christmas Theme for Mac and MacBook: Make Your Own Animated Christmas Desktop",
         "footer_label": "Animated Christmas desktop for Mac",
-        "meta_title": "MacBook Christmas Theme: Animated Mac Desktop | Wonderfall",
-        "description": "MacBook Christmas theme: macOS has none built in, so keep your own wallpaper and add moving snow, menu bar lights, decorated trees and Santa on top.",
+        "meta_title": "Mac & MacBook Christmas Theme: Animated Desktop | Wonderfall",
+        "description": "Mac Christmas theme for any MacBook: macOS has none built in, so keep your wallpaper and add moving snow, menu bar lights, decorated trees and Santa on top.",
         "summary": "Keep your wallpaper and build a moving Christmas scene on top: snow, lights, trees you decorate with a right-click, Santa and three ready-made looks"
       },
       "uk": {
@@ -1721,8 +1721,8 @@
           "video": "/videos/lights-scenes.mp4",
           "poster": "/videos/lights-scenes.jpg",
           "caption": {
-            "en": "Scenes switch the whole string at once; Celebration ends the clip with star bulbs.",
-            "uk": "Сцени змінюють усю гірлянду одразу; наприкінці увімкнено «Свято» із зірками."
+            "en": "Scenes switch the whole string at once; New Year with its 2027 bulbs sits in the same grid, and the clip ends on Celebration.",
+            "uk": "Сцени змінюють усю гірлянду одразу; «Новий рік» із лампочками 2027 є в тій самій сітці, а наприкінці увімкнено «Свято» із зірками."
           }
         }
       ]
