@@ -34,6 +34,38 @@ def sections(body):
     return out
 
 
+# The Telegram notice is a heads-up with the merge button; the full PR body stays on GitHub.
+# Andrew asked for a short one on 2026-12-21: title, one sentence, one meta line, unconfirmed count.
+DESC_CHARS = 160
+META_CHARS = 40
+
+
+def brief(text, limit):
+    """One line of at most `limit` characters, cut at a word boundary with an ellipsis."""
+    text = " ".join(re.sub(r"\*\*|__|`", "", text).split())
+    if len(text) <= limit:
+        return text
+    return text[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:—–-") + "…"
+
+
+def first_sentence(text):
+    paragraph = re.split(r"\n\s*\n", text.strip(), maxsplit=1)[0]
+    return re.split(r"(?<=[.!?])\s", " ".join(paragraph.split()), maxsplit=1)[0]
+
+
+def count_items(text):
+    """Bullets in a section, or 1 for plain text."""
+    return sum(1 for line in text.splitlines() if line.lstrip().startswith("- ")) or 1
+
+
+def items_word(n):
+    if n % 10 == 1 and n % 100 != 11:
+        return "пункт"
+    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
+        return "пункти"
+    return "пунктів"
+
+
 def build_message(title, url, body):
     s = sections(body)
     esc = telegram.esc
@@ -41,21 +73,17 @@ def build_message(title, url, body):
     head = "❄️ " if seasonal else "📝 "
     lines = [head + "<b>Нова чернетка: %s</b>" % esc(s.get("Назва") or title)]
     if s.get("Опис"):
-        lines += ["", esc(s["Опис"])]
-    lines.append("")
-    for label, key in (("Тип", "Тип"), ("Сезон", "Сезон"), ("SEO-запит", "SEO-запит")):
-        if s.get(key):
-            lines.append("<b>%s:</b> %s" % (label, esc(s[key])))
-    if s.get("GEO-запити"):
-        lines += ["<b>GEO-запити:</b>", esc(s["GEO-запити"])]
-    if s.get("Цінність"):
-        lines += ["", "<b>Цінність:</b> " + esc(s["Цінність"])]
-    if s.get("Медіа"):
-        lines += ["", "🎬 <b>Медіа:</b> " + esc(s["Медіа"])]
+        lines += ["", esc(brief(first_sentence(s["Опис"]), DESC_CHARS))]
+    meta = [brief(s[key].strip().splitlines()[0], META_CHARS) for key in ("Тип", "SEO-запит", "Сезон")
+            if s.get(key, "").strip() and (key != "Сезон" or seasonal)]
+    if meta:
+        lines += ["", esc(" · ".join(meta))]
     unconfirmed = s.get("Не підтверджено", "")
     if unconfirmed.strip().lower() not in NOTHING:
-        lines += ["", "⚠️ <b>Не підтверджено:</b>", esc(unconfirmed)]
-    lines += ["", esc(url)]
+        n = count_items(unconfirmed)
+        lines.append("⚠️ Не підтверджено: %d %s" % (n, items_word(n)))
+    if buttons(url) is None:
+        lines += ["", esc(url)]
     return "\n".join(lines)
 
 
