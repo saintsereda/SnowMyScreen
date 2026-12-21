@@ -37,7 +37,7 @@ def sections(body):
 # The Telegram notice is a heads-up with the merge button; the full PR body stays on GitHub.
 # Andrew asked for a short one on 2026-12-21: title, one sentence, one meta line, unconfirmed count.
 DESC_CHARS = 160
-META_CHARS = 80
+META_CHARS = 40
 
 
 def brief(text, limit):
