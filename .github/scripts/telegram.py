@@ -25,8 +25,10 @@ def _telegram(payload, token):
         return json.load(response)
 
 
-def send_telegram(message, token, chat_id, call=_telegram):
+def send_telegram(message, token, chat_id, call=_telegram, reply_markup=None):
     base = {"chat_id": chat_id, "disable_web_page_preview": True}
+    if reply_markup:
+        base["reply_markup"] = reply_markup
     try:
         result = call(dict(base, text=message, parse_mode="HTML"), token)
     except urllib.error.HTTPError as error:
