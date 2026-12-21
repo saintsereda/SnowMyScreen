@@ -1220,20 +1220,20 @@
       "slug": "koiart-cozymac-alternative-mac",
       "status": "published",
       "published": "2026-11-22",
-      "updated": "2026-11-28",
+      "updated": "2026-12-19",
       "en": {
         "title": "KoiArt Alternative for Mac: Wonderfall on the Mac App Store",
         "footer_label": "KoiArt alternative",
-        "meta_title": "KoiArt Alternative for Mac on the App Store | Wonderfall",
-        "description": "KoiArt sells a US$9 license with a key on its website. Wonderfall is the Mac App Store alternative: US$3.99 once, no key, 3D Santa and trees. November 2026.",
-        "summary": "What KoiArt’s website says about its price, license key and Windows version, and what Wonderfall offers on the Mac App Store, checked in November 2026"
+        "meta_title": "KoiArt App for Mac: Price, Key and Is It Safe? | Wonderfall",
+        "description": "KoiArt costs US$9 per computer, with a key emailed from koiart.app. Is it free or safe? Facts checked December 19, 2026, plus the Mac App Store alternative.",
+        "summary": "What KoiArt’s website says about its price, license key, safety and Windows version, and what Wonderfall offers on the Mac App Store, checked on December 19, 2026"
       },
       "uk": {
         "title": "Альтернатива KoiArt для Mac: Wonderfall у Mac App Store",
         "footer_label": "Альтернатива KoiArt",
         "meta_title": "Альтернатива KoiArt для Mac в App Store | Wonderfall",
-        "description": "KoiArt продає ліцензію з ключем за 9 доларів на своєму сайті. Wonderfall є в Mac App Store: без ключа, одна покупка, об’ємні Санта й ялинки. Листопад 2026.",
-        "summary": "Що сайт KoiArt пише про ціну, ключ ліцензії й версію для Windows і що пропонує Wonderfall у Mac App Store, перевірено в листопаді 2026 року"
+        "description": "KoiArt коштує 9 доларів за комп’ютер, ключ приходить на пошту. Чи він безкоштовний і безпечний? Факти на 19 грудня 2026 року й альтернатива з App Store.",
+        "summary": "Що сайт KoiArt пише про ціну, ключ ліцензії, безпеку й версію для Windows і що пропонує Wonderfall у Mac App Store, перевірено 19 грудня 2026 року"
       },
       "cover": {
         "video": "/videos/snow-christmas-1440p.mp4",
@@ -1259,8 +1259,8 @@
               "video": "/videos/snowman-wardrobe-square.mp4",
               "poster": "/videos/snowman-wardrobe-square.jpg",
               "caption": {
-                "en": "In the Snowman Wardrobe, a new hat and buttons show on the 3D snowman right away; Santa Hat is second in the Hat tab.",
-                "uk": "У гардеробі сніговика нова шапка й ґудзики одразу з’являються на об’ємному сніговику, а Шапка Санти друга на вкладці «Головний убір»."
+                "en": "A new hat and buttons show on the 3D snowman right away (recorded in version 1.6.1; since 1.6.2 you pick each part from round buttons instead of this window).",
+                "uk": "Нова шапка й ґудзики одразу з’являються на об’ємному сніговику (запис із версії 1.6.1; з 1.6.2 кожну частину обирають круглими кнопками, а не в цьому вікні)."
               }
             }
           ]
