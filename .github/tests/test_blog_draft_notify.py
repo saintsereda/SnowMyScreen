@@ -42,15 +42,15 @@ garland-showcase.mp4 as cover; record snow over a browser window
 
 class Sections(unittest.TestCase):
     def test_buttons_for_a_pr_url(self):
-        url = "https://github.com/saintsereda/SnowMyScreen/pull/120"
+        url = "https://github.com/saintsereda/wonderfall-site/pull/120"
         self.assertEqual(n.buttons(url), {"inline_keyboard": [[
             {"text": "✅ Змерджити", "callback_data": "pr:merge:wonderfall:120"},
             {"text": "Відкрити PR", "url": url},
         ]]})
 
     def test_no_buttons_for_other_repos_or_without_a_pr_number(self):
-        self.assertIsNone(n.buttons("https://github.com/saintsereda/SnowMyScreen"))
-        self.assertIsNone(n.buttons("https://github.com/saintsereda/expensa/pull/120"))
+        self.assertIsNone(n.buttons("https://github.com/saintsereda/wonderfall-site"))
+        self.assertIsNone(n.buttons("https://github.com/saintsereda/expensa-site/pull/120"))
 
     def test_text_under_each_heading(self):
         s = n.sections(BODY)
@@ -59,7 +59,7 @@ class Sections(unittest.TestCase):
         self.assertNotIn("Intro", " ".join(s.values()))
 
 
-PR_URL = "https://github.com/saintsereda/SnowMyScreen/pull/7"
+PR_URL = "https://github.com/saintsereda/wonderfall-site/pull/7"
 
 
 class Message(unittest.TestCase):
