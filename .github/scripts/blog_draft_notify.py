@@ -35,9 +35,12 @@ def sections(body):
 
 
 # The Telegram notice is a heads-up with the merge button; the full PR body stays on GitHub.
-# Andrew asked for a short one on 2026-12-21: title, one sentence, one meta line, unconfirmed count.
+# Andrew asked for a short one on 2026-12-21: title, one sentence, one meta line, then the notes to check.
 DESC_CHARS = 160
 META_CHARS = 40
+# Notes from «Не підтверджено» are listed, not counted: a bare number says nothing (Andrew, 2026-12-22).
+NOTE_CHARS = 120
+NOTES_SHOWN = 3
 
 
 def brief(text, limit):
@@ -53,17 +56,21 @@ def first_sentence(text):
     return re.split(r"(?<=[.!?])\s", " ".join(paragraph.split()), maxsplit=1)[0]
 
 
-def count_items(text):
-    """Bullets in a section, or 1 for plain text."""
-    return sum(1 for line in text.splitlines() if line.lstrip().startswith("- ")) or 1
-
-
-def items_word(n):
-    if n % 10 == 1 and n % 100 != 11:
-        return "пункт"
-    if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14:
-        return "пункти"
-    return "пунктів"
+def note_items(text):
+    """Top-level bullets of a section, each on one line; plain text is one item, «нічого» is none."""
+    items, bullets = [], False
+    for line in text.splitlines():
+        match = re.match(r"[-*]\s+(.*)", line)
+        if match:
+            if not bullets:  # an intro line above the list is not an item
+                items, bullets = [], True
+            items.append(match.group(1))
+        elif items:
+            items[-1] += " " + re.sub(r"^[-*]\s+", "", line.strip())
+        else:
+            items.append(line.strip())
+    items = [re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", " ".join(item.split())) for item in items]
+    return [item for item in items if item.lower().rstrip(".") not in NOTHING]
 
 
 def build_message(title, url, body):
@@ -78,10 +85,12 @@ def build_message(title, url, body):
             if s.get(key, "").strip() and (key != "Сезон" or seasonal)]
     if meta:
         lines += ["", esc(" · ".join(meta))]
-    unconfirmed = s.get("Не підтверджено", "")
-    if unconfirmed.strip().lower() not in NOTHING:
-        n = count_items(unconfirmed)
-        lines.append("⚠️ Не підтверджено: %d %s" % (n, items_word(n)))
+    notes = note_items(s.get("Не підтверджено", ""))
+    if notes:
+        lines += ["", "⚠️ <b>Зверни увагу перед мерджем:</b>"]
+        lines += ["• " + esc(brief(note, NOTE_CHARS)) for note in notes[:NOTES_SHOWN]]
+        if len(notes) > NOTES_SHOWN:
+            lines.append("…і ще %d в PR" % (len(notes) - NOTES_SHOWN))
     if buttons(url) is None:
         lines += ["", esc(url)]
     return "\n".join(lines)
