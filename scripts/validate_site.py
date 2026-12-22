@@ -186,4 +186,20 @@ assert f'href="{ORIGIN}/download.html"' in (ROOT/'download.html').read_text()
 assert not (ROOT/'js/notifications.js').exists(),'Fabricated purchase notifications must be removed'
 for p in (ROOT/'content').glob('*.json'):json.loads(p.read_text())
 for p in (ROOT/'js').glob('*.json'):json.loads(p.read_text())
+# Every guide is its own App Store Connect campaign, or it cannot be told apart in App Analytics.
+campaigns={}
+for p in ROOT.glob('**/blog/*/index.html'):
+    where=p.parent.relative_to(ROOT).as_posix(); tokens=set()
+    for link in re.findall(r'href="(https://apps\.apple\.com/[^"]*)"',p.read_text()):
+        token=re.search(r'[?&](?:amp;)?ct=([^&"]*)',link)
+        if not re.search(r'/id6755106853(?!\d)',link):
+            assert not (token and token[1].startswith('blog')),f'{where}: another app is linked with our campaign: {link}'
+            continue
+        assert token and 'pt=127454389' in link,f'{where}: store link without a campaign: {link}'
+        tokens.add(token[1])
+    assert len(tokens)==1,f'{where}: expected one App Store campaign, found {sorted(tokens)}'
+    token=tokens.pop()
+    assert re.fullmatch(r'blog-[a-z0-9-]+',token) and len(token)<=30,f'{where}: bad campaign {token!r}'
+    assert campaigns.setdefault(token,where)==where,f'{where}: campaign {token} already belongs to {campaigns[token]}'
+assert campaigns,'No guides found for the campaign check'
 print(f'PASS: {len(pages)} pages, {len(locations)} canonical URLs in {"/".join(sorted(LANGS))}; localized metadata, JSON-LD, FAQ, attributed reviews, App Store facts, video fallback, local links, sitemap, RSS, consent assets and domain configuration.')
