@@ -29,6 +29,26 @@
       }
     },
     {
+      "slug": "mouse-trails-mac",
+      "status": "published",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "en": {
+        "title": "Mouse Trails on Mac: How to Get a Cursor Trail on macOS (Snow, Sparkles or Confetti)",
+        "footer_label": "Mouse trails on a Mac",
+        "meta_title": "Mouse Trails on Mac: Get a Cursor Trail | Wonderfall",
+        "description": "macOS has no mouse trails setting. Here is how to add cursor effects such as a snow trail or sparkles, how to remove a trail, and how to find a lost pointer.",
+        "summary": "How to add a snow, sparkle or confetti trail to the pointer, how to get rid of one, and what macOS offers if you keep losing the cursor"
+      },
+      "uk": {
+        "title": "Слід курсора на Mac: як додати за вказівником сніг, блискітки чи конфеті",
+        "footer_label": "Слід курсора на Mac",
+        "meta_title": "Слід курсора на Mac: сніг, блискітки, конфеті | Wonderfall",
+        "description": "У macOS немає сліду за курсором. Показую, як додати сніговий слід, блискітки чи конфеті, як його прибрати і що робити, якщо губите вказівник на екрані.",
+        "summary": "Як додати за курсором сніг, блискітки чи конфеті, як прибрати слід і що є в macOS, якщо ви губите вказівник"
+      }
+    },
+    {
       "slug": "winter-theme-mac",
       "status": "published",
       "published": "2026-12-12",
