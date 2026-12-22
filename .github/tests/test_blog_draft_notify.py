@@ -101,16 +101,32 @@ class Message(unittest.TestCase):
         self.assertTrue(n.build_message("t", PR_URL, body).startswith("📝"))
 
     def test_nothing_unconfirmed_is_left_out(self):
-        self.assertNotIn("Не підтверджено", self.msg)
+        self.assertNotIn("⚠️", self.msg)
 
-    def test_unconfirmed_claims_are_counted(self):
-        def with_unconfirmed(text):
-            return n.build_message("t", PR_URL, BODY.replace("## Не підтверджено\nнічого", "## Не підтверджено\n" + text))
-        self.assertIn("⚠️ Не підтверджено: 1 пункт", with_unconfirmed("- competitor price"))
-        self.assertIn("⚠️ Не підтверджено: 2 пункти", with_unconfirmed("- a\n- b"))
-        self.assertIn("⚠️ Не підтверджено: 5 пунктів", with_unconfirmed("- a\n- b\n- c\n- d\n- e"))
-        self.assertIn("⚠️ Не підтверджено: 1 пункт", with_unconfirmed("one paragraph without bullets"))
-        self.assertNotIn("competitor price", with_unconfirmed("- competitor price"))
+    def notes(self, text):
+        """Lines of the notes block for a given «Не підтверджено» section."""
+        msg = n.build_message("t", PR_URL, BODY.replace("## Не підтверджено\nнічого", "## Не підтверджено\n" + text))
+        head = "\n\n⚠️ <b>Зверни увагу перед мерджем:</b>\n"
+        return msg.split(head)[1].split("\n") if head in msg else []
+
+    def test_notes_are_listed(self):
+        # 2026-12-22: «Не підтверджено: 2 пункти» did not say what the two were.
+        self.assertEqual(self.notes("- competitor price\n- **b** & [c](https://example.com)"), ["• competitor price", "• b &amp; c"])
+        self.assertEqual(self.notes("one paragraph\nwithout bullets"), ["• one paragraph without bullets"])
+        self.assertEqual(self.notes("Old claims:\n- a\n  wrapped\n  - nested\n- b"), ["• a wrapped nested", "• b"])
+
+    def test_only_three_notes_are_shown(self):
+        self.assertEqual(self.notes("- a\n- b\n- c"), ["• a", "• b", "• c"])
+        self.assertEqual(self.notes("- a\n- b\n- c\n- d\n- e"), ["• a", "• b", "• c", "…і ще 2 в PR"])
+
+    def test_long_note_is_cut(self):
+        note = self.notes("- " + "word " * 80)[0]
+        self.assertLessEqual(len(note), 122)
+        self.assertTrue(note.endswith("…"))
+
+    def test_nothing_as_a_bullet_or_with_a_period_is_left_out(self):
+        for text in ("- нічого", "Нічого."):
+            self.assertEqual(self.notes(text), [])
 
     def test_html_is_escaped(self):
         body = BODY.replace("Christmas apps for Mac in 2026", "A <b> & B")
