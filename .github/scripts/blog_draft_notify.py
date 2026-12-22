@@ -102,7 +102,7 @@ def buttons(url):
     The merge button is handled by the Midweek Ops bot (src/worker/modules/telegram/callbacks/pr.ts),
     which knows this repo as `wonderfall`; keep the data format in step with it.
     """
-    match = re.fullmatch(r"https://github\.com/saintsereda/SnowMyScreen/pull/(\d+)", url or "")
+    match = re.fullmatch(r"https://github\.com/saintsereda/(?:wonderfall-site|SnowMyScreen)/pull/(\d+)", url or "")
     if not match:
         return None
     return {"inline_keyboard": [[
