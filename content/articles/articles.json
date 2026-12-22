@@ -920,19 +920,19 @@
       "slug": "snow-apps-mac",
       "status": "published",
       "published": "2026-11-27",
-      "updated": "2026-12-07",
+      "updated": "2026-12-17",
       "en": {
         "title": "Snow Apps for Mac in 2026: Which Ones Pile Snow on Your Windows",
         "footer_label": "Snow apps for Mac",
-        "meta_title": "Snowfall for Mac: 28 Snow Apps Compared | Wonderfall",
-        "description": "28 snowfall apps for Mac compared on December 7, 2026: which pile snow on your windows, which are free, how you clear the snow and where to get them.",
+        "meta_title": "Snow App for Mac: 33 Snowfall Apps Compared | Wonderfall",
+        "description": "33 snow apps for Mac and MacBook compared on December 17, 2026: which pile snow on your windows, which are free, how you clear the snow and where to get them.",
         "summary": "Which Mac snow apps let snow settle on your windows, which are free, which let you shovel it away, and whether they run on Intel"
       },
       "uk": {
         "title": "Застосунки зі снігом для Mac у 2026 році: у яких сніг лягає на вікна",
         "footer_label": "Застосунки зі снігом для Mac",
         "meta_title": "Застосунки зі снігом для Mac: сніг на вікнах | Wonderfall",
-        "description": "28 застосунків зі снігом для Mac станом на 7 грудня 2026 року: у яких сніг лягає на вікна, які безкоштовні, як прибрати сніг і де їх узяти.",
+        "description": "33 застосунки зі снігом для Mac і MacBook станом на 17 грудня 2026 року: у яких сніг лягає на вікна, які безкоштовні, як прибрати сніг і де їх узяти.",
         "summary": "У яких застосунках для Mac сніг лягає на вікна, які з них безкоштовні, де сніг можна розкопати лопатою і чи працюють вони на Mac з Intel"
       },
       "cover": {
@@ -1211,19 +1211,19 @@
       "slug": "new-year-mac-desktop",
       "status": "published",
       "published": "2026-11-23",
-      "updated": "2026-12-11",
+      "updated": "2026-12-19",
       "en": {
         "title": "New Year Wallpaper for Mac: Add 2027 Lights and Snow Over Your Own",
         "footer_label": "New Year desktop for Mac",
         "meta_title": "New Year Wallpaper for Mac and MacBook | Wonderfall",
-        "description": "Skip the New Year wallpaper hunt: make your Mac or MacBook desktop live with the New Year light scene, 2027 digit bulbs and snow over your own picture.",
+        "description": "macOS has no New Year wallpaper, so make your own: New Year lights with 2027 digit bulbs and snow move over your MacBook or Mac wallpaper while you work.",
         "summary": "Turn on the New Year light scene and 2027 bulbs, add snow, and let the lights switch to Midnight Gold by themselves"
       },
       "uk": {
-        "title": "Новорічна заставка на робочий стіл Mac і MacBook: гірлянда, лампочки-цифри 2027 і сніг",
+        "title": "Новорічні шпалери на макбук і заставка на робочий стіл Mac: гірлянда, лампочки-цифри 2027 і сніг",
         "footer_label": "Новорічна заставка на робочий стіл",
-        "meta_title": "Новорічна заставка на робочий стіл Mac 2027 | Wonderfall",
-        "description": "Новорічна заставка на макбук без пошуку шпалер: гірлянда «Новий рік», лампочки-цифри 2027, сніг і ялинка поверх ваших власних шпалер на Mac.",
+        "meta_title": "Новорічні шпалери на макбук і заставка Mac 2027 | Wonderfall",
+        "description": "Новорічні шпалери на макбук, що рухаються: гірлянда «Новий рік» з лампочками-цифрами 2027 і сніг поверх вашої власної картинки, а не замість неї.",
         "summary": "Сцена «Новий рік», лампочки-цифри 2027, сніг і ялинка з інвентаря, а на свята гірлянда сама переходить на «Опівнічне золото»"
       },
       "cover": {
@@ -1240,8 +1240,8 @@
           "video": "/videos/lights-scenes.mp4",
           "poster": "/videos/lights-scenes.jpg",
           "caption": {
-            "en": "The Scenes grid in Settings > Lights: the clip switches through Winter Night, Cozy Evening, Spring Bloom and Celebration, and New Year sits in the bottom row.",
-            "uk": "Сцени в розділі «Гірлянда»: на записі по черзі вмикаються «Зимова ніч», «Затишний вечір», «Весняний цвіт» і «Свято», а «Новий рік» стоїть у нижньому ряду (на записі англійський інтерфейс)."
+            "en": "The Scenes grid in Settings > Lights: the clip switches through Winter Night, Cozy Evening, Spring Bloom and Celebration; New Year is in the same grid.",
+            "uk": "Сцени в розділі «Гірлянда»: на записі по черзі вмикаються «Зимова ніч», «Затишний вечір», «Весняний цвіт» і «Свято», а «Новий рік» є в тій самій сітці (на записі англійський інтерфейс)."
           }
         },
         {
@@ -1819,19 +1819,19 @@
       "status": "published",
       "featured": true,
       "published": "2026-10-05",
-      "updated": "2026-12-07",
+      "updated": "2026-12-17",
       "en": {
         "title": "Snow on Mac: How to Make It Snow on Your Mac or MacBook Desktop",
         "footer_label": "Snow on your Mac desktop",
-        "meta_title": "Snow on Mac: Make It Snow on Your MacBook | Wonderfall",
-        "description": "Get a snow effect on your Mac or MacBook in a few steps: snow falls behind or over your windows, piles up, and you shovel it away. Updated for 1.6.2.",
+        "meta_title": "Mac Snow Effect: Make It Snow on Your MacBook | Wonderfall",
+        "description": "Get a snow effect or a snow theme on your Mac or MacBook in a few steps: snow falls behind or over your windows, piles up, and you shovel it away.",
         "summary": "Falling snow on your Mac or MacBook, behind or over your windows, on one or two displays, drifts you can shovel and other seasonal effects"
       },
       "uk": {
         "title": "Як зробити сніг на робочому столі Mac чи MacBook (та інші сезонні ефекти)",
         "footer_label": "Сніг на робочому столі Mac",
         "meta_title": "Як зробити сніг на робочому столі Mac | Wonderfall",
-        "description": "Як за кілька кроків зробити сніг на робочому столі Mac чи MacBook: за вікнами чи поверх них, на двох моніторах, з кучугурами, які можна розкопати.",
+        "description": "Як зробити сніг чи снігову тему на робочому столі Mac або MacBook: за вікнами чи поверх них, на двох моніторах, з кучугурами, які можна розкопати.",
         "summary": "Сніг на робочому столі Mac чи MacBook за вікнами чи поверх них, на одному чи двох дисплеях, кучугури, які можна розкопати, та інші сезонні ефекти"
       },
       "cover": {
@@ -1939,19 +1939,19 @@
       "slug": "animated-snow-mac-desktop",
       "status": "published",
       "published": "2026-10-29",
-      "updated": "2026-12-07",
+      "updated": "2026-12-17",
       "en": {
         "title": "Animated Snow on Your Mac: Live Wallpaper, Screensaver or Overlay?",
         "footer_label": "Live wallpaper, screensaver or overlay",
         "meta_title": "Snow Live Wallpaper on Mac? Your 3 Options | Wonderfall",
-        "description": "Want a snow live wallpaper or a snow screensaver on your Mac? Compare both with an overlay that keeps snow falling and piling up while you work.",
+        "description": "A snow live wallpaper, a snowfall screensaver or an overlay on your Mac or MacBook: only one keeps snow falling over your own wallpaper while you work.",
         "summary": "What macOS offers, how snow live wallpapers, screensavers and overlays differ, whether a free snow screensaver exists, and which keeps snow on screen while you work"
       },
       "uk": {
         "title": "Анімований сніг на Mac: живі шпалери, заставка чи оверлей?",
         "footer_label": "Живі шпалери, заставка чи оверлей",
         "meta_title": "Живі шпалери зі снігом на Mac: 3 варіанти | Wonderfall",
-        "description": "Хочете живі шпалери зі снігом на Mac? Порівнюємо рухомі шпалери, сніжну заставку й оверлей, у якому сніг падає й накопичується, поки ви працюєте.",
+        "description": "Хочете живі шпалери зі снігом на Mac? Порівнюємо рухомі шпалери, заставку на робочий стіл зі снігом і оверлей, де сніг падає й накопичується під час роботи.",
         "summary": "Що є в самій macOS, чим відрізняються живі шпалери, заставка й оверлей, чи буває безкоштовна сніжна заставка і в якому варіанті сніг видно під час роботи"
       },
       "cover": {
