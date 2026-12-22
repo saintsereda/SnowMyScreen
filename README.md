@@ -45,7 +45,7 @@ For a phone preview, start the server with `python3 -m http.server 8000 --bind 0
 
 New content is present in the HTML without JavaScript. The website supports English at `/` and Ukrainian at `/uk/`. Each page has its own canonical URL and reciprocal `en`/`uk` hreflang. The preview and rotating headline honor reduced motion and pause off screen and in hidden tabs.
 
-The website brand is Wonderfall. Cloudflare Workers serves `getwonderfall.com` from branch `main` of `saintsereda/SnowMyScreen` (since 2026-12-14, see Hosting); GitHub Pages still builds as a fallback. `content/site.json` and `CNAME` use that domain; a push to `main` publishes changes. The existing App Store destination and consent storage identifiers stay unchanged. Canonical URLs, EN/UK hreflang, social metadata, schema IDs, RSS, sitemap and the AI source index use the configured origin. The validator checks that it matches the local `CNAME`. The generator versions CSS, homepage JavaScript, navigation JavaScript and icon URLs by file content; regenerate pages after editing them.
+The website brand is Wonderfall. Cloudflare Workers serves `getwonderfall.com` from branch `main` of `saintsereda/wonderfall-site` (since 2026-12-14, see Hosting); GitHub Pages still builds as a fallback. `content/site.json` and `CNAME` use that domain; a push to `main` publishes changes. The existing App Store destination and consent storage identifiers stay unchanged. Canonical URLs, EN/UK hreflang, social metadata, schema IDs, RSS, sitemap and the AI source index use the configured origin. The validator checks that it matches the local `CNAME`. The generator versions CSS, homepage JavaScript, navigation JavaScript and icon URLs by file content; regenerate pages after editing them.
 
 ### Hosting
 
