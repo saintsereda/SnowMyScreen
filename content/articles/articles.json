@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "slug": "wonderfall-1-6-3-cursor-effects",
+      "status": "published",
+      "published": "2026-12-22",
+      "updated": "2026-12-22",
+      "en": {
+        "title": "Wonderfall 1.6.3: Cursor Effects, a Snowman in a Sweater and Mittens, and Snow That Melts",
+        "footer_label": "What’s new in Wonderfall 1.6.3",
+        "meta_title": "Wonderfall 1.6.3: Cursor Effects and Mittens | Wonderfall",
+        "description": "Wonderfall 1.6.3 adds cursor effects to your Mac, from a snow trail to hearts, dresses your snowman in a sweater and mittens, and lets settled snow melt.",
+        "summary": "A snow trail, confetti or hearts behind your pointer, a sweater and hot cocoa for your snowman, and settled snow that can melt by itself"
+      },
+      "uk": {
+        "title": "Wonderfall 1.6.3: ефекти курсора, сніговик у светрі й рукавицях і сніг, що тане",
+        "footer_label": "Що нового у Wonderfall 1.6.3",
+        "meta_title": "Wonderfall 1.6.3: ефекти курсора й рукавиці | Wonderfall",
+        "description": "У Wonderfall 1.6.3 за курсором на Mac тягнеться сніговий слід, конфеті чи сердечка, сніговик вдягає светр і рукавиці, а сніг може поволі танути.",
+        "summary": "Сніговий слід, конфеті чи сердечка за курсором, светр і гаряче какао для сніговика, а сніг, що ліг, може розтанути сам"
+      },
+      "cover": {
+        "video": "/videos/snowman-building.mp4",
+        "poster": "/videos/snowman-building.jpg",
+        "alt": {
+          "en": "Two snowmen built from rolled snowballs at the bottom of a desktop",
+          "uk": "Два сніговики з накатаних куль унизу робочого столу"
+        }
+      },
+      "inline": [
+        {
+          "after": "windows",
+          "video": "/videos/window-snow.mp4",
+          "poster": "/videos/window-snow.jpg",
+          "caption": {
+            "en": "Snow settles on top of a window and slides off when you drag the window quickly.",
+            "uk": "Сніг лягає на верхній край вікна й обсипається, якщо різко потягти вікно."
+          }
+        }
+      ]
+    },
+    {
       "slug": "mac-snow-apps-safe",
       "status": "published",
       "published": "2026-12-14",

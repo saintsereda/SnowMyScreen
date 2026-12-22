@@ -11,7 +11,7 @@
 - Controls include intensity, size, speed and wind. Snow can pile up at the bottom of the screen and be cleared with a shovel.
 - Optional weather matching uses location permission and Apple WeatherKit.
 - Rain is a visual effect without ambient rain audio.
-- US store price checked on 2026-11-26: US$3.99. Prices depend on the region and may change; the App Store is the source of pricing.
+- US store price checked on 2026-12-22: US$3.99. Prices depend on the region and may change; the App Store is the source of pricing.
 - The app is a desktop overlay, not a replacement for wallpaper or the macOS screensaver.
 
 ## Official product sources
@@ -24,6 +24,7 @@
 
 ## Guides
 - [Mac desktop guides](https://getwonderfall.com/blog/)
+- [Wonderfall 1.6.3: Cursor Effects, a Snowman in a Sweater and Mittens, and Snow That Melts](https://getwonderfall.com/blog/wonderfall-1-6-3-cursor-effects/): Wonderfall 1.6.3 adds cursor effects to your Mac, from a snow trail to hearts, dresses your snowman in a sweater and mittens, and lets settled snow melt.
 - [Are Snow and Christmas Apps for Mac Safe? What to Check Before You Install One](https://getwonderfall.com/blog/mac-snow-apps-safe/): Are snow and Christmas apps for Mac safe? What macOS checks before one opens, which permissions to question, and how to remove an app you don’t trust.
 - [Winter Theme for Mac and MacBook: Snow, Winter Night Lights and a Snowman That Stay After Christmas](https://getwonderfall.com/blog/winter-theme-mac/): macOS has no winter theme. Build one on your Mac or MacBook: falling snow, Winter Night lights and a snowman that stay on the desktop after Christmas.
 - [Fun Things to Do With Your New MacBook Neo: First Steps, Then Make It Snow, Call Santa and Hang Lights](https://getwonderfall.com/blog/fun-things-macbook-neo/): First things to do with a new MacBook Neo, from Apple’s setup steps, then the fun ones: snow on your windows, Santa, penguins, lights and a snowman.
@@ -70,6 +71,7 @@
 ## Українською
 - [Ефекти, відгуки та відповіді на питання](https://getwonderfall.com/uk/)
 - [Посібники](https://getwonderfall.com/uk/blog/)
+- [Wonderfall 1.6.3: ефекти курсора, сніговик у светрі й рукавицях і сніг, що тане](https://getwonderfall.com/uk/blog/wonderfall-1-6-3-cursor-effects/): У Wonderfall 1.6.3 за курсором на Mac тягнеться сніговий слід, конфеті чи сердечка, сніговик вдягає светр і рукавиці, а сніг може поволі танути.
 - [Чи безпечні застосунки зі снігом для Mac? Що перевірити, перш ніж ставити](https://getwonderfall.com/uk/blog/mac-snow-apps-safe/): Як перевірити застосунок зі снігом для Mac до встановлення: що робить сама macOS, які дозволи мають насторожити і як видалити те, чому не довіряєте.
 - [Зимова тема для Mac і MacBook: сніг, гірлянда «Зимова ніч» і сніговик, які лишаються після Різдва](https://getwonderfall.com/uk/blog/winter-theme-mac/): Зимової теми в macOS немає, але її можна зібрати: сніг на екрані, гірлянда «Зимова ніч» і сніговик, які лишаються на робочому столі й після Різдва.
 - [Чим зайнятися на новому MacBook Neo: перші кроки, а тоді сніг, Санта і гірлянда на робочому столі](https://getwonderfall.com/uk/blog/fun-things-macbook-neo/): Що зробити першим на новому MacBook Neo і чим зайнятися взимку: кроки й поради Apple, а ще сніг на вікнах, Санта, пінгвіни, гірлянда й сніговик.
