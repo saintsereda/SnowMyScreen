@@ -2032,19 +2032,19 @@
       "slug": "snowman-mac-desktop",
       "status": "published",
       "published": "2026-11-10",
-      "updated": "2026-12-11",
+      "updated": "2026-12-22",
       "en": {
         "title": "How to Build a Snowman on Your Mac Desktop (and Dress It Up)",
         "footer_label": "Build a snowman on your desktop",
         "meta_title": "Build and Dress a Snowman on Your Mac Desktop | Wonderfall",
-        "description": "No snowman screensaver needed: let snow pile up on your Mac screen, build a snowman or place a ready-made one, and dress it with a right-click in Wonderfall.",
+        "description": "A desktop snowman decoration for your Mac: build it from fallen snow or place a ready-made one, then dress it in a hat, a sweater and mittens in Wonderfall.",
         "summary": "Roll, stack, dress and throw: playing with the snow that piles up on your screen"
       },
       "uk": {
         "title": "Як зліпити сніговика на робочому столі Mac (і вбрати його)",
         "footer_label": "Сніговик на робочому столі",
         "meta_title": "Сніговик на робочому столі Mac: зліпити й вбрати | Wonderfall",
-        "description": "Сніговик на робочий стіл Mac без заставки: хай сніг накопичується внизу екрана, зліпіть сніговика чи поставте готового й вберіть його у Wonderfall.",
+        "description": "Сніговик на робочий стіл Mac: зліпіть його зі снігу внизу екрана або поставте готового й вдягніть у шапку, светр і рукавиці у Wonderfall.",
         "summary": "Котити, ліпити, вбирати й кидати: гра зі снігом, що накопичується на екрані"
       },
       "cover": {
@@ -2061,8 +2061,8 @@
           "video": "/videos/window-snow.mp4",
           "poster": "/videos/window-snow.jpg",
           "caption": {
-            "en": "Snow settles on top of a window and slides off when you move it.",
-            "uk": "Сніг лягає на верхній край вікна й обсипається, коли вікно рухають."
+            "en": "Snow settles on top of a window and slides off when you drag it quickly.",
+            "uk": "Сніг лягає на верхній край вікна й обсипається, якщо різко потягти вікно."
           }
         },
         {
