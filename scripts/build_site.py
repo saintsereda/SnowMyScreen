@@ -15,8 +15,25 @@ origin_parts = urlsplit(ORIGIN)
 assert origin_parts.scheme == 'https' and origin_parts.hostname and not origin_parts.path and not origin_parts.query and not origin_parts.fragment and not origin_parts.username, 'Set a plain HTTPS origin in content/site.json.'
 STORE_DATA = json.loads((ROOT/'content/app-store.json').read_text())
 STORE = 'https://apps.apple.com/app/id6755106853'
-# App Store Connect campaign link for blog pages, so App Analytics shows sales from the blog.
-BLOG_STORE = 'https://apps.apple.com/app/apple-store/id6755106853?pt=127454389&ct=blog&mt=8'
+def blog_campaign(lang, suffix):
+    """App Store Connect campaign token (ct) of a blog page. Every guide gets its own from its slug, so a new
+    guide is a separate campaign with nothing to set up: App Store Connect lists it by itself once the link has
+    brought 5 first-time downloads. The lists of guides share 'blog'. Tokens are permanent: a changed token
+    starts a new campaign. Apple allows 30 characters, so a long slug becomes its beginning plus a short hash.
+    The same rule lives in blog/src/utils/campaign.mjs of the Expensa site; keep them identical."""
+    slug = suffix.removeprefix('blog/').strip('/')
+    if not slug: return 'blog'
+    if lang != 'en': slug = f'{lang}-{slug}'  # one slug in every language here
+    full = f'blog-{slug}'
+    if len(full) <= 30: return full
+    return f'blog-{slug[:18].rstrip("-")}-{hashlib.sha1(slug.encode()).hexdigest()[:6]}'
+
+def tag_store_links(out, lang, suffix):
+    """Puts the page's campaign on every link to our own store page; links to other apps stay as they are."""
+    query = f'pt=127454389&ct={blog_campaign(lang, suffix)}&mt=8'
+    out = out.replace(f'href="{STORE}"', f'href="{E(f"https://apps.apple.com/app/apple-store/id6755106853?{query}")}"')
+    # The same page under another address, such as a regional one cited as a source.
+    return re.sub(r'href="(https://apps\.apple\.com/[^"?]*/id6755106853)(?:\?(?!pt=)[^"]*)?"', lambda m: f'href="{m[1]}?{E(query)}"', out)
 UPDATED = SITE['content_updated']
 # Every locale gets the homepage, support and privacy. Blog guides and the press kit exist only in
 # FULL_LANGS; other locales link to the English versions of those pages.
@@ -115,7 +132,7 @@ def navigation(c, suffix='', preview=False):
 def page(c, suffix, *args, **kwargs):
     out=_page(c, suffix, *args, **kwargs)
     if suffix.startswith('blog/'):
-        out=out.replace(f'href="{STORE}"', f'href="{E(BLOG_STORE)}"')
+        out=tag_store_links(out, c['lang'], suffix)
     return out
 
 def _page(c, suffix, title, description, body, schemas=(), article=None, preview=False):
